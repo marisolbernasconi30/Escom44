@@ -7,6 +7,45 @@
     <style>
         @import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css');
         @import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js');
+
+/*  ESTE ES EL CÓDIGO CSS PARA LA IMAGEN DE LA ESCUELA EN EL CONTENEDOR */
+        .bg-cover {
+        background-image: url("frente_escuela.png"); /* ruta de la imagen */
+        background-size: cover;   /* hace que la imagen ocupe todo el contenedor */
+        background-position: center; /* centra la imagen */
+        padding: 100px 20px; /* espacio interno para que el texto respire */
+     }
+
+     /*  ESTE CODIGO CSS ES PARA LAS IMAGENES Y TARJETAS */ 
+ .card-custom {
+      color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      min-height: 350px;
+    }
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6); /* oscurece para que se lea el texto */
+    }
+    .card-content {
+      position: relative;
+      z-index: 1;
+      padding: 20px;
+    }
+    ul {
+      list-style: none; /* saca los puntitos */
+      padding-left: 0;
+    }
+    li i {
+      color: #fff176; /* amarillo claro para resaltar los checks */
+      margin-right: 8px;
+    }
+
+    /* ACA TERMINA  */ 
     </style>
 </head>
 <body>
@@ -158,9 +197,81 @@
 
 <!-- ACA TERMINAN LOS TEXTOS -->
         
+<!-- CONTENEDOR CON LA IMAGEN DE LA ESCUELA, tiene codigo css arriba  -->
 
+<div class="container-fluid text-white text-center bg-cover">
+  <h1 class="display-3 fw-bold">
+    ¿POR QUÉ ELEGIR NUESTRAS TECNICATURAS?
+  </h1>
+</div>
+<!-- HASTA ACÁ TERMINA EL CONTENEDOR CON LA IMAGEN DE LA ESCUELA -->
 
+<!-- TARJETAS CON IMAGENES Y TEXTO -->
 
+<div class="bg-light">
+
+<div class="container py-5">
+  <div class="row" id="cards-container">
+    <!-- Aquí se van a inyectar las tarjetas -->
+  </div>
+</div>
+
+<script>
+  const tecnicaturas = [
+    {
+      titulo: "Tecnicatura en Gestión Industrial",
+      beneficios: [
+        "Formación orientada a la industria y los procesos productivos.",
+        "Pasantías en empresas locales y regionales.",
+        "Docentes especializados en gestión industrial.",
+        "Infraestructura con biblioteca y aulas equipadas.",
+        "Título oficial con validez nacional."
+      ],
+      duracion: "Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuita",
+      imagen: "imagen_gestion_presentacion.jpg", // Cambia por tu ruta
+      color: "rgba(255,87,34,0.85)"
+    },
+    {
+      titulo: "Tecnicatura en Análisis de Sistemas Informáticos",
+      beneficios: [
+        "Alta demanda laboral en el sector tecnológico.",
+        "Prácticas profesionales en entornos reales de sistemas.",
+        "Docentes capacitados en programación y redes.",
+        "Laboratorios de computación totalmente equipados.",
+        "Título oficial con validez nacional."
+      ],
+      duracion: "Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuita",
+      imagen: "imagen_analisis_presentacion.jpg",
+      color: "rgba(25,25,112,0.85)"
+    },
+    
+  ];
+
+  const container = document.getElementById("cards-container");
+
+  tecnicaturas.forEach(tec => {
+    const beneficiosHTML = tec.beneficios
+      .map(b => `<li><i class="bi bi-check-circle"></i>${b}</li>`)
+      .join("");
+    const card = `
+      <div class="col-md-6 mb-4">
+        <div class="card-custom" style="background-image:url('${tec.imagen}')">
+          <div class="overlay" style="background:${tec.color}"></div>
+          <div class="card-content">
+            <h4 class="fw-bold">${tec.titulo}</h4>
+            <p class="mb-1"><strong>BENEFICIOS:</strong></p>
+            <ul>${beneficiosHTML}</ul>
+            <p class="mt-3"><strong>${tec.duracion}</strong></p>
+          </div>
+        </div>
+      </div>
+    `;
+    container.innerHTML += card;
+  });
+</script>
+
+</div>
+<!-- HASTA ACÁ TERMINAN LAS TARJETAS CON IMAGENES Y TEXTO -->
 
 
 
@@ -183,5 +294,5 @@ Hay que buscar si están bien los colores o no.
 
 
 -->
-</body>
+</div>
 </html>
