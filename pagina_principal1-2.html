@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Superior de Comercio N° 44</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="#hero-section"><img src="escuela-logo.png" alt="Logo de la Institución"></a>
+                <span class="school-name">Escuela Superior de Comercio N°44</span>
+            </div>
+            <div class="nav-container">
+                <div class="top-menu">
+                    <a href="#">Contacto</a>
+                    <a href="#">Biblioteca</a>
+                    <a href="#">Preguntas Frecuentes</a>
+                    <div class="search-container">
+                        <input type="text" placeholder="Buscar...">
+                        <i class="fa-solid fa-search"></i>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-links">
+                        <li><a href="#" class="active-link">Inicio</a></li>
+                        <li class="has-submenu">
+                            <a href="#">Institución</a>
+                            <ul class="submenu">
+                                <li><a href="#">Historia</a></li>
+                                <li><a href="#">Secretaria</a></li>
+                                <li><a href="#">Cantina</a></li>
+                                <li><a href="#">Fotocopiadora</a></li>
+                                <li><a href="#">Recorrer Institución</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="#">Oferta Académica</a>
+                            <ul class="submenu">
+                                <li><a href="#">Nivel Medio</a></li>
+                                <li><a href="#">Nivel Superior</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Docentes</a></li>
+                        <li><a href="#">Galería</a></li>
+                        <li><a href="#">Noticias</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="options-container">
+                <div class="language-options">
+                    <button id="lang-btn" class="lang-button">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>ES</span>
+                    </button>
+                </div>
+                <div class="theme-options">
+                    <button id="theme-btn" class="toggle-button">
+                        <i class="fa-solid fa-sun icon light-icon"></i>
+                        <i class="fa-solid fa-moon icon dark-icon"></i>
+                        <span class="slider"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <section class="hero-carousel" id="hero-section">
+        <div class="hero-slide active">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2 class="hero-title hero-title-careers">¡CONOCÉ NUESTRAS CARRERAS!</h2>
+                <a href="#" class="button button-transparent-blue">INSCRÍBETE</a>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2 class="hero-title hero-title-welcome">LES DAMOS LA BIENVENIDA A UNA INSTITUCIÓN QUE CRECE</h2>
+            </div>
+        </div>
+        
+        <a class="prev" onclick="plusSlides(-1)"><i class="fas fa-chevron-left"></i></a>
+        <a class="next" onclick="plusSlides(1)"><i class="fas fa-chevron-right"></i></a>
+    </section>
+
+    <section class="levels-section">
+        <div class="level-card level-medium">
+            <div class="level-overlay"></div>
+            <h3>NIVEL MEDIO</h3>
+        </div>
+        <div class="level-card level-superior">
+            <div class="level-overlay"></div>
+            <h3>NIVEL SUPERIOR</h3>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="values-content">
+            <h2 class="values-title">FORMAMOS JÓVENES CON VALORES, COMPROMISO Y FUTURO</h2>
+            <p class="values-description">
+                En la Escuela Superior de Comercio N° 44 creemos en una educación que transforma.
+                Impulsamos el desarrollo integral de nuestros estudiantes, preparándolos para ser líderes.
+                Nuestros programas académicos están diseñados para fortalecer sus habilidades y su pensamiento crítico.
+                Nuestro propósito es brindar una formación de calidad que les permita construir un futuro sólido, formular sus talentos y se prepare para
+                enfrentar los desafíos del mundo con responsabilidad y ética.
+            </p>
+        </div>
+    </section>
+
+    <section class="tech-section">
+        <div class="tech-title-container">
+            <h2 class="tech-title">¿POR QUÉ ELEGIR NUESTRAS TECNICATURAS?</h2>
+        </div>
+        <div class="tech-cards-grid">
+            <div class="tech-card tech-orange">
+                <h4 class="card-title"><i class="fa-solid fa-clipboard-list"></i> Tecnicatura en Gestión Industrial</h4>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Formación teórico-práctica.</li>
+                    <li><i class="fa-solid fa-check"></i> Formación orientada a la industria y los procesos productivos.</li>
+                    <li><i class="fa-solid fa-check"></i> Prácticas en empresas líderes y referentes.</li>
+                    <li><i class="fa-solid fa-check"></i> Docentes especializados en el área industrial.</li>
+                    <li><i class="fa-solid fa-check"></i> Infraestructura con bibliotecas y aulas equipadas.</li>
+                    <li><i class="fa-solid fa-check"></i> Título oficial con validez nacional.</li>
+                </ul>
+                <p>Duración: 3 años | Presencial: Sede Gálvez | Costo: Gratuita</p>
+            </div>
+            <div class="tech-card tech-blue">
+                <h4 class="card-title"><i class="fa-solid fa-laptop-code"></i> Tecnicatura en Análisis de Sistemas Informáticos</h4>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Alta demanda laboral en el sector tecnológico.</li>
+                    <li><i class="fa-solid fa-check"></i> Prácticas profesionales en entornos reales de sistemas.</li>
+                    <li><i class="fa-solid fa-check"></i> Docentes capacitados en programación y redes.</li>
+                    <li><i class="fa-solid fa-check"></i> Laboratorios de computación totalmente equipados.</li>
+                    <li><i class="fa-solid fa-check"></i> Título oficial con validez nacional.</li>
+                </ul>
+                <p>Duración: 2 años | Opcional: Ciberseguridad 2° año | Costo: Gratuita</p>
+            </div>
+            <!-- --- MODIFICACIÓN: Tarjeta de Robótica con nueva clase y contenedor para el botón --- -->
+            <div class="tech-card tech-red">
+                <h4 class="card-title"><i class="fa-solid fa-robot"></i> ROBOTICA con ARDUINO</h4>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Desde nociones de programación de forma práctica.</li>
+                    <li><i class="fa-solid fa-check"></i> Diseña y arma tus propios robots y proyectos tecnológicos.</li>
+                    <li><i class="fa-solid fa-check"></i> Aprendé y experimentá en un ambiente de energía.</li>
+                    <li><i class="fa-solid fa-check"></i> Docentes profesionales teóricos y de experiencia práctica.</li>
+                    <li><i class="fa-solid fa-check"></i> Desarrollá creatividad, ingenio y pensamiento crítico.</li>
+                </ul>
+                <div class="button-container">
+                    <a href="#" class="button button-white">INSCRÍBETE</a>
+                </div>
+            </div>
+            <div class="tech-image">
+                <img src="robotica.jpg" alt="Robótica con Arduino">
+            </div>
+        </div>
+    </section>
+
+    <!-- --- MODIFICACIÓN: Nueva sección de Noticias --- -->
+    <section class="news-section">
+        <h2 class="section-title">NOTICIAS</h2>
+        <div class="news-grid">
+            <div class="news-card news-text-card">
+                <h3>Título de la Noticia</h3>
+                <p class="news-date">17 de Septiembre, 2025</p>
+                <p>Aquí va un resumen o texto introductorio sobre la noticia más reciente de la institución. Puede hablar de eventos, logros de estudiantes, o anuncios importantes para la comunidad educativa.</p>
+                <a href="#" class="read-more-btn">Leer Más</a>
+            </div>
+            <div class="news-card news-image-card">
+                <img src="https://via.placeholder.com/600x400.png?text=Imagen+de+Noticia" alt="Imagen representativa de la noticia">
+            </div>
+        </div>
+    </section>
+
+    <!-- --- MODIFICACIÓN: Nueva sección de Galería --- -->
+    <section class="gallery-section">
+        <h2 class="section-title">GALERÍA</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Proyecto+1" alt="Foto de la galería 1">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Evento+Escolar" alt="Foto de la galería 2">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Instalaciones" alt="Foto de la galería 3">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Alumnos" alt="Foto de la galería 4">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Feria+de+Ciencias" alt="Foto de la galería 5">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/400x300.png?text=Acto+Oficial" alt="Foto de la galería 6">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="escuela-logo.png" alt="Logo Institución">
+        </div>
+        <div class="footer-info">
+            <p>&copy; 2024 Escuela Superior de Comercio N°44</p>
+            <p>Sarmiento 755 (2252) Gálvez - Santa Fe - Tel +54 (03404) 481266 | 481096</p>
+        </div>
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-regular fa-envelope"></i></a>
+            <a href="#"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
