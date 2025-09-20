@@ -6,47 +6,51 @@
     <title>Escom44</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <style>
-      .custom-carousel { background: linear-gradient(135deg, #e0e0e0, #f5f5f5); /* gris difuminado */
-                          padding: 20px 0; /* espacio arriba y abajo */}
-      .carousel-inner {  background: linear-gradient(135deg, #e0e0e0, #f5f5f5); /* gris difuminado */}
+      .blur-background {filter: blur(19px) brightness(60%);
+                        opacity: 1;
+                        z-index: 0;
+                        transform: scale(1.1); /* agranda 10% para cubrir bordes */}
 
+      .carousel-item .z-2 { position: relative;
+                            z-index: 2; /* contenido visible por encima del fondo */}
     </style>
 </head>
 <body>
     <!-- ESTO ES EL LA BARRA DE NAVEGACION DE ARRIBA DE TODO -->
 <div id="menu-container"></div>
 <!-- ACA EMPIEZA EL CÓDIGO DEL CARRUCEL-->
-<div id="carouselExampleCaptions" class="carousel slide custom-carousel">
+<div id="carouselExampleCaptions" class="carousel slide custom-carousel carousel-fade py-1" data-bs-ride="carousel">
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
-
   <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="Robotica1.webp" class="d-block w-50 mx-auto" alt="...">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica1.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica1.webp" class="d-block mx-auto w-50 position-relative" alt="...">
       <div class="carousel-caption d-none d-md-block">
         <h5>First slide label</h5>
         <p>Some representative placeholder content for the first slide.</p>
       </div>
     </div>
-    <div class="carousel-item">
-      <img src="Imagenes/2f8036b8-92fe-49ab-8aaa-9c461e8369de.jpg" class="d-block w-50 mx-auto" alt="...">
+    <div class="carousel-item" data-bs-interval="3000">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica2.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica2.webp" class="d-block mx-auto w-50 position-relative" alt="...">
       <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
       </div>
     </div>
-    <div class="carousel-item">
-      <img src="Imagenes/73814646819295362f183aecb78f7e6b33222d0f.jpg" class="d-block w-50 mx-auto" alt="...">
+    <div class="carousel-item" data-bs-interval="3000">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica3.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica3.webp" class="d-block mx-auto w-50 position-relative" alt="...">
       <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <p>Some representative placeholder content for the third slide.</p>
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
       </div>
     </div>
   </div>
-
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
@@ -56,7 +60,6 @@
     <span class="visually-hidden">Next</span>
   </button>
 </div>
-
 <div id="footer-container"></div>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
