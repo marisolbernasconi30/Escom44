@@ -1,0 +1,136 @@
+<!doctype html> <!-- Tipo de documento: HTML5 -->
+<html lang="es"> <!-- Idioma de la página en español -->
+<head>
+  <meta charset="utf-8" /> <!-- Configura la codificación de caracteres -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- Escala la página en móviles -->
+
+  <!-- Bootstrap 5.3 CSS desde CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (para usar iconos como fa-computer, fa-gear, etc.) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <title>Tarjetas - Ejemplo</title> <!-- Título de la pestaña del navegador -->
+
+  <!-- CSS propio (mínimo necesario) -->
+  <style>
+    .custom-card {
+      height: 600px;              /* fija la altura de la tarjeta en pantallas grandes */
+      border-radius: 1rem;        /* esquinas redondeadas */
+      overflow: hidden;           /* oculta contenido que se desborde */
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15); /* sombra alrededor de la tarjeta */
+      position: relative;         /* posición relativa para posibles elementos internos */
+    }
+
+    .card-header-center {
+      transition: margin 0.35s ease, transform 0.35s ease; 
+      /* transición suave cuando se mueva el título */
+    }
+
+    .content-collapse {
+      background-color: rgba(255,255,255,0.9); /* fondo blanco semitransparente */
+      color: #222;                             /* color del texto */
+      padding: 1rem;                           /* espaciado interno */
+      border-radius: 0.5rem;                   /* esquinas redondeadas */
+    }
+
+    @media (max-width: 767.98px) { /* reglas solo para pantallas chicas (móviles) */
+      .custom-card {
+        height: auto;   /* la tarjeta crece según el contenido */
+        min-height: 320px; /* altura mínima */
+      }
+    }
+  </style>
+</head>
+<body class="bg-light"> <!-- Fondo gris claro usando utilidad de Bootstrap -->
+
+<div class="container my-5"> <!-- Contenedor Bootstrap con margen vertical -->
+  <div class="row g-4"> <!-- Fila con separación (gutter) de 4 -->
+
+    <!-- TARJETA 1 -->
+    <div class="col-12 col-md-6"> <!-- Igual que la primera columna -->
+      <div class="card text-white custom-card"
+           style="background-image: url('imagen_gestion_presentacion.jpg'); background-size: cover; background-position: center;">
+           <!-- Tarjeta con imagen de fondo distinta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo con flex column -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Header con icono y título -->
+
+            <div class="mb-3">
+              <i class="fa-solid fa-gear fa-3x"></i> <!-- Icono de engranaje -->
+            </div>
+
+            <a class="fs-4 fw-bold text-white text-decoration-none"
+               data-bs-toggle="collapse" href="#collapseCard2" role="button"
+               aria-expanded="false" aria-controls="collapseCard2">
+               <!-- Botón que abre/cierra el collapse de la tarjeta 1 -->
+              GESTIÓN INDUSTRIAL
+            </a>
+          </div>
+
+          <div class="collapse mt-3" id="collapseCard2">
+            <!-- Contenido que aparece al hacer click -->
+
+            <div class="content-collapse"> <!-- Fondo blanco semitransparente -->
+              <p class="mb-3">
+               Formamos técnicos superiores con competencias humanas y conceptuales, que permite realizar una correcta toma de decisiones, tanto a nivel medio como directivo en las Áreas de gestión del talento humano, comercialización, producción, cadena de suministro, finanzas y nuevos emprendimientos, con una concepción estratégica que garantiza el crecimiento empresarial.
+              </p>
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- Fin card-body -->
+      </div> <!-- Fin card -->
+    </div> <!-- Fin columna -->
+
+    <!-- TARJETA 2 -->
+    <div class="col-12 col-md-6"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+      <div class="card text-white custom-card"
+           style="background-image: url('imagen_analisis_presentacion.jpg'); background-size: cover; background-position: center;">
+           <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
+
+            <div class="mb-3"> <!-- Margen abajo -->
+              <i class="fa-solid fa-computer fa-3x"></i> <!-- Icono de computadora grande -->
+            </div>
+
+            <a class="fs-4 fw-bold text-white text-decoration-none"
+               data-bs-toggle="collapse" href="#collapseCard1" role="button"
+               aria-expanded="false" aria-controls="collapseCard1">
+               <!-- El título funciona como botón que abre/cierra el collapse -->
+              ANÁLISIS FUNCIONAL DE SISTEMAS INFORMÁTICOS
+            </a>
+          </div>
+
+          <div class="collapse mt-3" id="collapseCard1">
+            <!-- Sección colapsable (se abre/cierra al hacer click en el título) -->
+
+            <div class="content-collapse"> <!-- Contenedor estilizado para el texto -->
+              <p class="mb-3">
+                Este técnico estará capacitado para comprender e interpretar fines, negocios o actividades de una organización, analizar los procesos que se llevan a cabo, averiguar las necesidades de información, proponer mejoras, especificar requisitos de software, redactar manuales y procedimientos, y apoyar la puesta en marcha de sistemas, actuando de nexo entre usuarios de la organización y el grupo de proyecto.
+              </p>
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- Fin card-body -->
+      </div> <!-- Fin card -->
+    </div> <!-- Fin columna -->
+
+  </div> <!-- Fin fila -->
+</div> <!-- Fin contenedor -->
+
+<!-- Bootstrap Bundle con Popper: necesario para que collapse funcione -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
