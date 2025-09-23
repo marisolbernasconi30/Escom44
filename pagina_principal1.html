@@ -1,163 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escom44</title>
-    <style>
-        @import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css');
-        @import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js');
-
-/*  ESTE ES EL CÓDIGO CSS PARA LA IMAGEN DE LA ESCUELA EN EL CONTENEDOR */
-        .bg-cover {
-        background-image: url("frente_escuela.png"); /* ruta de la imagen */
-        background-size: cover;   /* hace que la imagen ocupe todo el contenedor */
-        background-position: center; /* centra la imagen */
-        padding: 100px 20px; /* espacio interno para que el texto respire */
-     }
-
-     /*  ESTE CODIGO CSS ES PARA LAS IMAGENES Y TARJETAS */ 
- .card-custom {
-      color: white;
-      border-radius: 15px;
-      overflow: hidden;
-      background-size: cover;
-      background-position: center;
-      position: relative;
-      min-height: 350px;
-    }
-    .overlay {
-      position: absolute;
-      inset: 0;
-      background: rgba(0,0,0,0.6); /* oscurece para que se lea el texto */
-    }
-    .card-content {
-      position: relative;
-      z-index: 1;
-      padding: 20px;
-    }
-    ul {
-      list-style: none; /* saca los puntitos */
-      padding-left: 0;
-    }
-    li i {
-      color: #fff176; /* amarillo claro para resaltar los checks */
-      margin-right: 8px;
-    }
-
-    /* ACA TERMINA  */ 
-    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style-general-sheet.css">
 </head>
 <body>
-    <!-- ESTO ES EL LA BARRA DE NAVEGACION DE ARRIBA DE TODO -->
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid d-flex p-4" style="background-color: #323d4e;">
-    <a class="navbar-brand text-white" href="#"><img src="Logo-Blanco 1.png" alt=""> <b>Escuela Superior de Comercio N°44</b></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="d-flex flex-column">
-    <div class="d-flex flex-row collapse navbar-collapse " id="navbarSupportedContent">
-      <ul class="navbar-nav mb-2 mb-lg-0">
-        <li class="nav-item "><a class="nav-link active text-white" aria-current="page" href="#"> Contacto</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="biblioteca8.html"> Biblioteca</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="preguntas_frecuentes9.html"> Preguntas frecuentes</a></li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
-        <button class="btn btn-success" type="submit">Buscar</button>
-      </form>
-    </div>
-    <div class="d-flex flex-column collapse navbar-collapse " id="navbarSupportedContent"> 
-      <ul class="navbar-nav mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="#"> Home</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="institucion2.html"> Institución</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="oferta_academica3.html"> Oferta academica</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="docentes4.html"> Docentes</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="galeria5.html"> Galeria</a></li>
-        <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="noticias6.html"> Noticias</a></li>
-      </ul>
-    </div>
-    </div>
-  </div>
-</nav>
-<!-- ACA TERMINA EL CODIGO DE LA BARRA DE NAVEGACIÓN-->
-<div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
-  <div class="carousel-inner">
-    <div class="carousel-indicators">
+<!-- ESTO ES EL LA BARRA DE NAVEGACION DE ARRIBA DE TODO -->
+<div id="menu-container"></div>
+<!-- ACA EMPIEZA EL CÓDIGO DEL CARRUCEL-->
+<div id="carouselExampleCaptions" class="carousel slide custom-carousel carousel-fade py-1" data-bs-ride="carousel">
+  <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
-    <div class="carousel-item active" data-bs-interval="3000"> 
-    <div class="card text-white">
-      <img src="imagen1.png" class="card-img" alt="Imagen">
-      <div class="card-img-overlay d-flex align-items-center justify-content-center">
-      <div class="row">
-          <div class="col">
-            <p><h1><b>¡CONOCÉ NUESTRAS</b></h1></p>
-            <p><h1><b>CARRERAS!</b></h1></p>
-            <button class="btn btn-success" type="submit"><b>INSCRIBITE</b></button>
-          </div>
-          <div class="col">
-            <h1 style="color: #fe6734;"><b>LES DAMOS LA BIENVENIDA</b></h1> <h1><b>A UNA INSTITUCIÓN QUE CRECE</b></h1>
-          </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica1.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica1.webp" class="d-block mx-auto w-50 position-relative" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
       </div>
-      </div>
-    </div>
     </div>
     <div class="carousel-item" data-bs-interval="3000">
-      <div class="card text-white">
-      <img src="imagen2.png" class="card-img" alt="Imagen">
-      <div class="card-img-overlay d-flex align-items-center justify-content-center">
-      <div class="row">
-          <div class="col">
-            <p><h1><b>¡CONOCÉ NUESTRAS</b></h1></p>
-            <p><h1><b>CARRERAS!</b></h1></p>
-            <button class="btn btn-success" type="submit"><b>INSCRIBITE</b></button>
-          </div>
-          <div class="col">
-            <h1 style="color: #fe6734;"><b>LES DAMOS LA BIENVENIDA</b></h1> <h1><b>A UNA INSTITUCIÓN QUE CRECE</b></h1>
-          </div>
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica2.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica2.webp" class="d-block mx-auto w-50 position-relative" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
       </div>
-      </div>
-    </div>
     </div>
     <div class="carousel-item" data-bs-interval="3000">
-      <div class="card text-white">
-      <img src="imagen3.png" class="card-img" alt="Imagen">
-      <div class="card-img-overlay d-flex align-items-center justify-content-center">
-      <div class="row">
-          <div class="col">
-            <p><h1><b>¡CONOCÉ NUESTRAS</b></h1></p>
-            <p><h1><b>CARRERAS!</b></h1></p>
-            <button class="btn btn-success" type="submit"><b>INSCRIBITE</b></button>
-          </div>
-          <div class="col">
-            <h1 style="color: #fe6734;"><b>LES DAMOS LA BIENVENIDA</b></h1> <h1><b>A UNA INSTITUCIÓN QUE CRECE</b></h1>
-          </div>
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica3.webp" class="d-block w-100 h-100 position-absolute top-0 start-0 object-fit-cover blur-background" alt="...">
+      <img src="Imagenes/Imagenes Webp/Robotica/Robotica3.webp" class="d-block mx-auto w-50 position-relative" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
       </div>
-      </div>
-    </div>
     </div>
   </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
   </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
 </div>
-<!-- ACA TERMINA EL CODIGO DEL CARRUCEL-->
-<!-- SECTOR DEL NIVEL MEDIO Y DEL NIVEL SUPERIOR-->
 
-<!-- SECTOR NIVEL MEDIO-->
+<!-- esta es una prueba de las tarjetas utilizando bootstrap-->
+<!-- este seria las tarjetas de nivel secundario y la de nivel superior-->
+
 <div class="row mt-2">
   <div class="col-6">
     <div class="card text-white">
-      <img src="fb2d0655c5776b86b6626d24b50b5aef3506d529.jpg" class="card-img" style="border-radius: 25px;" alt="Imagen">
+      <img src="Imagenes/fb2d0655c5776b86b6626d24b50b5aef3506d529.jpg" class="card-img"  alt="Imagen">
       <div class="card-img-overlay d-flex align-items-center justify-content-center">
         <a class="nav-link active text-white" aria-current="page" href="nivel_medio7.html"> <h1><b>NIVEL MEDIO</b></h1></a>
       </div>
@@ -166,18 +68,16 @@
   <!-- SECTOR NIVEL SUPERIOR-->
   <div class="col-6">
     <div class="card text-white">
-      <img src="73814646819295362f183aecb78f7e6b33222d0f.jpg" class="card-img" style="border-radius: 25px;" alt="Imagen">
+      <img src="Imagenes/73814646819295362f183aecb78f7e6b33222d0f.jpg" class="card-img"  alt="Imagen">
       <div class="card-img-overlay d-flex align-items-center justify-content-center">
         <a class="nav-link active text-white" aria-current="page" href="oferta_academica3.html"> <h1><b>NIVEL SUPERIOR</b></h1></a>
       </div>
     </div>
   </div>
 </div>
+<!-- FIN DE LAS TARJETAS NIVEL SUPERIOR Y MEDIO-->
 
-<!-- HASTA ACÁ TERMINA EL SECTOR DEL NIVEL MEDIO Y DEL NIVEL SUPERIOR-->
-
-<!-- ACA EMPIEZAN LOS TEXTOS -->
-    
+<!-- ESTO ES EL TEXTO DE LA ESCUELA-->
 <div class="row">
   <!-- Franja superior -->
   <div class="col-12 text-center py-4" style="background-color: #f95c2d; color: white;">
@@ -196,119 +96,180 @@
 </div>
 
 <!-- ACA TERMINAN LOS TEXTOS -->
-        
-<!-- CONTENEDOR CON LA IMAGEN DE LA ESCUELA, tiene codigo css arriba  -->
-
-<div class="container-fluid text-white text-center bg-cover">
-  <h1 class="display-3 fw-bold">
-    ¿POR QUÉ ELEGIR NUESTRAS TECNICATURAS?
-  </h1>
-</div>
-<!-- HASTA ACÁ TERMINA EL CONTENEDOR CON LA IMAGEN DE LA ESCUELA -->
-
-<!-- TARJETAS CON IMAGENES Y TEXTO -->
-
-<div class="bg-light">
-
-<div class="container py-5">
-  <div class="row" id="cards-container">
-    <!-- Aquí se van a inyectar las tarjetas -->
-  </div>
+<!-- ACA EMPIEZA LA IMAGEN CON EL TEXTO -->
+<div class="container-fluid text-white text-center position-relative py-5 px-3 py-md-5 px-md-5" 
+     style="background-image: url('frente_escuela.png'); 
+            background-size: cover; 
+            background-position: center;">
   
+  <!-- Overlay oscuro -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.5);">
+  </div>
+
+  <!-- Contenido -->
+  <div class="position-relative">
+    <h1 class="display-3 fw-bold">
+      ¿POR QUÉ ELEGIR NUESTRAS TECNICATURAS?
+    </h1>
+  </div>
 </div>
 
-<script>
-  const tecnicaturas = [
-    {
-      titulo: "Tecnicatura en Gestión Industrial",
-      beneficios: [
-        "Formación orientada a la industria y los procesos productivos.",
-        "Pasantías en empresas locales y regionales.",
-        "Docentes especializados en gestión industrial.",
-        "Infraestructura con biblioteca y aulas equipadas.",
-        "Título oficial con validez nacional."
-      ],
-      duracion: "Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuita",
-      imagen: "imagen_gestion_presentacion.jpg", // Cambia por tu ruta
-      color: "rgba(255,87,34,0.85)"
-    },
-    {
-      titulo: "Tecnicatura en Análisis de Sistemas Informáticos",
-      beneficios: [
-        "Alta demanda laboral en el sector tecnológico.",
-        "Prácticas profesionales en entornos reales de sistemas.",
-        "Docentes capacitados en programación y redes.",
-        "Laboratorios de computación totalmente equipados.",
-        "Título oficial con validez nacional."
-      ],
-      duracion: "Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuita",
-      imagen: "imagen_analisis_presentacion.jpg",
-      color: "rgba(25,25,112,0.85)"
-    },
-    {
-      titulo: "Robotica con Arduino",
-      beneficios: [
-        "Apredé electrónica y programación de forma práctica.",
-        "Diseñá y armá tus propios robots y proyectos tecnológicos.",
-        "Docentes con experiencia en innovación y tecnología educativa.",
-        "Acceso a kits de Arduino y materiales de práctica.",
-        "Desarrollá creatividad lógica y pensamiento crítico."
-      ],
-      duracion: "Costo: Gratuito",
-      imagen: "imagen_arduino_presentacion.jpg",
-      color: "rgba(25,25,112,0.85)"
-    },
-    
-  ];
+<!-- ACA TERMINA LA IMAGEN CON EL TEXTO -->
 
-  const container = document.getElementById("cards-container");
+<!-- INICIO DE LAS OTRAS TARJETAS CON BOOTSTRAP -->
 
-  tecnicaturas.forEach(tec => {
-    const beneficiosHTML = tec.beneficios
-      .map(b => `<li><i class="bi bi-check-circle"></i>${b}</li>`)
-      .join("");
-    const card = `
-      <div class="col-md-6 mb-4">
-        <div class="card-custom" style="background-image:url('${tec.imagen}')">
-          <div class="overlay" style="background:${tec.color}"></div>
-          <div class="card-content">
-            <h4 class="fw-bold">${tec.titulo}</h4>
-            <p class="mb-1"><strong>BENEFICIOS:</strong></p>
-            <ul>${beneficiosHTML}</ul>
-            <p class="mt-3"><strong>${tec.duracion}</strong></p>
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- Gestión Industrial -->
+    <div class="col-md-6">
+      <div class="card text-white h-100" 
+           style="background-image: url('imagen_gestion_presentacion.jpg'); background-size: cover; background-position: center;">
+        <div class="card-body bg-dark bg-opacity-50">
+          <!-- el titulo de la tarjeta tambien es un boton-->
+          <div class="text-center">
+            <a href="#" class="fs-2 fw-bold text-white text-decoration-none link-underline-hover">Tecnicatura en Gestión Industrial</a>
+          </div>
+          <!-- lo que contiene la tarjeta-->
+          <ul class="list-unstyled">
+            <li><i class="fa-solid fa-check"></i> ✓ Formación orientada a la industria y los procesos productivos.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Pasantías en empresas locales y regionales.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Docentes especializados en gestión industrial.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Infraestructura con biblioteca y aulas equipadas.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+          </ul>
+          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Análisis de Sistemas -->
+    <div class="col-md-6">
+      <div class="card text-white h-100" 
+           style="background-image: url('imagen_analisis_presentacion.jpg'); background-size: cover; background-position: center;">
+        <div class="card-body bg-dark bg-opacity-50">
+          <!-- el titulo de la tarjeta tambien es un boton-->
+          <div class="text-center">
+            <a href="#" class="fs-2 fw-bold text-white text-decoration-none link-underline-hover">Tecnicatura en Análisis Funcional de Sistemas Informáticos </a>
+          </div>
+          <!-- lo que contiene la tarjeta-->
+          <ul class="list-unstyled">
+            <li><i class="fa-solid fa-check"></i> ✓ Alta demanda laboral en el sector tecnológico.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Prácticas profesionales en entornos reales de sistemas.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Docentes capacitados en programación y redes.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Laboratorios de computación totalmente equipados.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+          </ul>
+          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
+        </div>
+      </div>
+    </div>
+    <!-- Robótica -->
+    <div class="col-md-6">
+      <div class="card text-white h-100" 
+           style="background-image: url('imagen_arduino_presentacion.jpg'); background-size: cover; background-position: center;">
+        <div class="card-body bg-dark bg-opacity-50">
+          <h4 class="card-title"><i class="fa-solid fa-robot"></i> Robótica con Arduino</h4>
+          <ul class="list-unstyled">
+            <li><i class="fa-solid fa-check"></i> ✓ Apredé electrónica y programación de forma práctica.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Diseñá y armá tus propios robots y proyectos tecnológicos.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Docentes con experiencia en innovación y tecnología educativa.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Acces o a kits de Arduino y materiales de práctica.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Desarrollá creatividad lógica y pensamiento crítico.</li>
+          </ul>
+           <p>Costo: Gratuito</p>
+          <div class="text-center">
+            <a href="#" class="btn btn-light fw-bold">INSCRÍBETE</a>
           </div>
         </div>
       </div>
-    `;
-    container.innerHTML += card;
-  });
-</script>
+    </div>
 
+  </div>
 </div>
-<!-- HASTA ACÁ TERMINAN LAS TARJETAS CON IMAGENES Y TEXTO -->
+<!-- Sección Noticias -->
+<section id="noticias" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Noticias</h2>
+    <div class="row">
+      
+      <!-- Noticia 1 2026-->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/noticia1.jpg" class="card-img-top" alt="Noticia 1">
+          <div class="card-body">
+            <h5 class="card-title">Título de la noticia 1</h5>
+            <p class="card-text">Breve descripción o resumen de la noticia...</p>
+            
+            <!-- Botón Leer más -->
+            <a class="btn btn-primary" data-bs-toggle="collapse" href="#noticia1" role="button" aria-expanded="false" aria-controls="noticia1">
+              Leer más
+            </a>
 
+            <!-- Contenido oculto -->
+            <div class="collapse mt-3" id="noticia1">
+              <p>
+                Este es el contenido extendido de la noticia.  
+                Podés poner más texto, imágenes o incluso enlaces aquí.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Noticia 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/noticia2.jpg" class="card-img-top" alt="Noticia 2">
+          <div class="card-body">
+            <h5 class="card-title">Título de la noticia 2</h5>
+            <p class="card-text">Otra descripción breve...</p>
+            
+            <a class="btn btn-primary" data-bs-toggle="collapse" href="#noticia2" role="button" aria-expanded="false" aria-controls="noticia2">
+              Leer más
+            </a>
 
-<!-- PARA NO OLVIDAR: 
-CONTENEDORES
-<div class="container-sm">100% wide until small breakpoint</div>
-<div class="container-md">100% wide until medium breakpoint</div>
-<div class="container-lg">100% wide until large breakpoint</div>
-<div class="container-xl">100% wide until extra large breakpoint</div>
-<div class="container-xxl">100% wide until extra extra large breakpoint</div>
--->
+            <div class="collapse mt-3" id="noticia2">
+              <p>
+                Aquí se muestra el resto de la información de la noticia 2.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Noticia 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/noticia3.jpg" class="card-img-top" alt="Noticia 3">
+          <div class="card-body">
+            <h5 class="card-title">Título de la noticia 3</h5>
+            <p class="card-text">Pequeño resumen...</p>
+            
+            <a class="btn btn-primary" data-bs-toggle="collapse" href="#noticia3" role="button" aria-expanded="false" aria-controls="noticia3">
+              Leer más
+            </a>
+
+            <div class="collapse mt-3" id="noticia3">
+              <p>
+                Información completa de la noticia 3.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FIN DE LAS TARJETAS CON BOOTSTRAP -->  
+
+<div id="footer-container"></div>
+
+<!--este script inserta el codigo html del main-menu y footer-->
+<script src="script-general-sheet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-
-<!-- TENER EN CUENTA: 
- 
-Propongo que en la parte de abajo del código, tener comentado los colores para tenerlos a mano y no estar buscando en internet cada vez que los necesitemos.
-
-Hay que buscar si están bien los colores o no. 
-
- @Marcos: Sollll, yo trataria de tener por ejemplo, tres tipos de fuente (letras) para todo el codigo, a posteriori, podemos agregar algun efecto 
- localmente, por ejemplo, agergar alguna sombra, algun relleno, modificar algun tamaño, etc., pero yo diria de tratar de no tener un desorten con 
- los tipos de letras -->
-
-</div>
+</body>
 </html>
