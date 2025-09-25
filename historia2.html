@@ -1,167 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Escom44</title>
-    <style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escom44</title>
+  <style>
     .hero {
-  position: relative;       /* Necesario para posicionar hijos dentro */
-  height: 280px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;         /* evita que algo sobresalga */
-}
+      position: relative;
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
 
-.hero img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;        /* para que la imagen llene el espacio */
-  filter: brightness(0.6);  /* oscurece un poco la foto para resaltar el texto */
-}
+    .hero img {
+      width: 69.50%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.6);
+    }
 
-.hero h1 {
-  position: absolute;       /* se coloca sobre la imagen */
-  color: #fff;
-  font-size: 3rem;
-  font-weight: bold;
-  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
-}
+    .hero h1 {
+      position: absolute;
+      color: #ffffff;
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
 
-
-    /* Contenedor de pestañas */
     .tab-content {
       background: #fff;
-      border-radius: 0 0 8px 8px;
+      width: 100%;       /* ocupa el ancho completo */
       padding: 2rem;
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     }
 
-    /* Subtítulos (años) */
     #historia h4 {
       margin-top: 1.5rem;
       color: #2c3e50;
       font-weight: bold;
     }
 
-    /* Imágenes de historia */
     .historia-img {
       border-radius: 8px;
       box-shadow: 0 4px 8px rgba(0,0,0,0.2);
       margin-bottom: 1rem;
     }
-      </style>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
-    <!-- en el div inferior se inserta el main-menu o menu de navegación (con la opcion de inicio, oferta academica, etc.)-->
-    <div id="menu-container"></div>
-        <div id="menu-container"> </div>
-            <div class="Historia">
-    
-    <div class="container mt-4">
-        <ul class="nav nav-tabs" id="myTab" role="tablist">
-          <li class="nav-item" role="presentation">
-            <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button" role="tab">Historia</button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button" role="tab">Misión</button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button" role="tab">Objetivos</button>
-          </li>
-        </ul>
-    
-        <div class="hero">
-            <img src="/Imagenes/imagen1.png" alt="Historia">
-            <h1>Nosotros</h1>
-          </div>
-          
-        
-          <!-- Secciones -->
-          <div class="container mt-4">
-            <ul class="nav nav-tabs" id="myTab" role="tablist">
-              <li class="nav-item">
-                <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
-              </li>
-              <li class="nav-item">
-                <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
-              </li>
-              <li class="nav-item">
-                <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
-              </li>
+  <div class="small py-1">
+    <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
+      
+      <!-- Iconos -->
+      <div class="d-flex align-items-center">
+      <i class="bi bi-telephone p-1"></i></i>+54(03404)481266/481096
+      <a class="nav-link px-2" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank"><i class="bi bi-geo-alt-fill p-1"></i>Sarmiento 755- Gálvez, Santa Fe</a>
+      </div>
+      
+      <div class="d-flex">
+      <!-- Accesos -->
+      <a class="nav-link px-1 border-end" href="#">Contacto</a>
+      <a class="nav-link px-1 border-end" href="biblioteca8.html">Ingresantes</a>
+      <a class="nav-link px-1 border-end" href="preguntas_frecuentes9.html">Preguntas Frecuentes</a>
+      </div>
+  
+      <div class="d-flex align-items-center">
+      <a class="nav-link px-2" href="https://www.facebook.com/escom.galvez" target="_blank"><i class="bi bi-facebook" style="font-size:1rem; color:#1877F2;"></i></a>
+      <a class="nav-link px-2" href="https://www.instagram.com/escom44/" target="_blank"><i class="bi bi-instagram" style="font-size:1rem; color:#E4405F;"></i></a>
+      <a class="nav-link px-2" href="#"><i class="bi bi-globe"></i> ES</a>
+      <a class="nav-link px-2" href="#"><i id="themeToggle" class="bi bi-moon-fill" role="button" style="font-size: 1rem; cursor: pointer;"></i></a>
+      </div>
+  
+    </div>
+  </div>
+  
+  <!-- BARRA PRINCIPAL -->
+  <nav class="navbar navbar-expand-md py-1 border-top">
+    <div class="container-fluid">
+  
+      <!-- LOGO -->
+      <a class="navbar-brand d-flex align-items-center" href="pagina_principal1.html">
+        <img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo Institución" width="70" class="me-2">
+        <span class="d-none d-md-inline"><strong>Escuela Superior de Comercio Nº44</strong></span>
+        <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis de sistemas.webp" alt="Logo Institución" width="50" class="me-0">
+        <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp" alt="Logo Institución" width="50" class="me-2">
+      </a>
+  
+      <!-- Botón hamburguesa -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+        aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Menú -->
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-md-auto text-start text-md-end">
+          <li class="nav-item"><a class="nav-link" href="pagina_principal1.html"><i class="bi bi-house p-1"></i>Inicio</a></li>
+  
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="institucionDropdown" role="button" data-bs-toggle="dropdown">Institución</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="historia2.html">Historia</a></li>
+              <li><a class="dropdown-item" href="#">Secretaría</a></li>
+              <li><a class="dropdown-item" href="#">Recorrer Institución</a></li>
             </ul>
-        
-            <div class="tab-content" id="myTabContent">
-        
-              <!-- Historia -->
-              <div class="tab-pane fade show active" id="historia" role="tabpanel">
-                <div class="tabla">
-                  <table>
-                    <tr>
-                      <td> <h4>1943</h4><br>
-                <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
-                  Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
-        
-                <h4>1945</h4> <br>
-                      <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p></td>
-                      <th><img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" height="450" width="550"></th>
-                      
-                    </tr>
-                  </table>
-                  
-                  
-                </div>
-                <h4>1946</h4>
-                        <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
-                      Asesora: Sra. Nelly T. Q. de Riveros<br>
-                      Presidente: Sr. Osvaldo Lotto<br>
-                      Vice-Presidente: Sr. Félix Mainetti<br>
-                      Secretario: Sr. Miguel Zapata<br>
-                      Pro-Secretario: Hermógenes Acuña<br>
-                      Tesorero: Sr. Antonio Trudo<br>
-                      Pro-Tesorero: Sr. Nicolás Sierra<br>
-                      Vocales: Sra. Albina S. de Píccoli, Sr. Francisco Baudrino, Sr. Salomón F. Rad, Sra. Elisa C. de Mezzadra, Sr. Viviano Carrizo.<br>
-                      Vocales Suplentes: Srta. Ana María Rambaldo, Sr. Humberto Rigalli, Sra. María T. de De María, Sr. Remigio Arlfo, Sra. Julia R. de Righi.<br>
-                      Revisadores de Cuenta: Carmen Riera y Argentina Godoy.</p>
-                      <h4>1947</h4>
-                      <p>14/4<br> Por falta de salones en la Escuela Técnica de Oficios de la Nación pasan a funcionar 1º, 2º, 3º año por la mañana y 4º y 5º año por la tarde.</p>
-                      <p>25/5<br> Previa autorización del Ministerio se procedió a bendecir la bandera donada por dicha repartición, acto en el que se realizó una misa de campaña a cargo del Pbro. Juan Giampoli, profesor de religión, quien dirigió unas palabras además del profesor Julio Cesar Arri.</p>
-                <h4>1953</h4>
-                <p>Se inauguró el nuevo edificio con la ayuda del Batallón de Ingenieros de Construcción 121 de Santo Tomé.</p>
-                <h4>1960</h4><br>
-                <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
-                  Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
-        
-                <h4>1964</h4> <br>
-                      <p>
-                        <h4>1964</h4> <br>
-                      <p>
-              </div>
+          </li>
+  
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="ofertaDropdown" role="button" data-bs-toggle="dropdown">Oferta académica</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="nivel_medio7.html">Nivel medio</a></li>
+              <li><a class="dropdown-item" href="nivel_superior10.html">Nivel superior</a></li>
+            </ul>
+          </li>
+  
+          <li class="nav-item"><a class="nav-link" href="#">Docentes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Galeria</a></li>
+        </ul>
+      </div>
+  
+    </div>
+  </nav>
+  <!-- Menú -->
+  <div id="menu-container"></div>
 
+  <!-- Hero dinámico -->
+  <div class="hero">
+    <img id="hero-img" src="/Imagenes/imagen1.png" alt="Sección">
+    <h1 id="hero-title">Nuestra Historia</h1>
+  </div>
+
+  <!-- Tabs -->
+  <div class="container mt-4">
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+      <li class="nav-item">
+        <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
+      </li>
+    </ul>
+
+    <!-- Contenido -->
+    <div class="tab-content" id="myTabContent">
+
+      <!-- Historia -->
+      <div class="tab-pane fade show active" id="historia" role="tabpanel">
         
-              <!-- Misión -->
-              <div class="tab-pane fade" id="mision" role="tabpanel">
-                <h2 class="fw-bold text-primary mb-4">Nuestra Misión</h2>
-                <p>Brindar formación integral a nuestros estudiantes, fomentando valores éticos y ciudadanos, preparándolos para la inserción laboral y el acceso a estudios superiores.</p>
-              </div>
-        
-              <!-- Objetivos -->
-              <div class="tab-pane fade" id="objetivos" role="tabpanel">
-                <h2 class="fw-bold text-success mb-4">Nuestros Objetivos</h2>
-                <ul>
-                  <li>Promover la excelencia académica.</li>
-                  <li>Desarrollar el pensamiento crítico y creativo.</li>
-                  <li>Fomentar la participación activa en la comunidad.</li>
-                  <li>Reforzar el compromiso social de los estudiantes.</li>
-                </ul>
-              </div>
-        
-            </div>
-          </div>
-        
-          <!-- Bootstrap JS -->
-          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <div class="tabla">
+          <table>
+            <tr>
+              <td> 
+                <h2 class="fw-bold text-danger mb-4">Historia</h2>
+                <h4>1943</h4><br>
+                <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
+                  Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
+
+                <h4>1945</h4> <br>
+                <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
+              </td>
+              <th>
+                <img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" height="450" width="550">
+              </th>
+            </tr>
+          </table>
+        </div>
+
+        <h4>1946</h4>
+        <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
+        Asesora: Sra. Nelly T. Q. de Riveros<br>
+        Presidente: Sr. Osvaldo Lotto<br>
+        Vice-Presidente: Sr. Félix Mainetti<br>
+        Secretario: Sr. Miguel Zapata<br>
+        Pro-Secretario: Hermógenes Acuña<br>
+        Tesorero: Sr. Antonio Trudo<br>
+        Pro-Tesorero: Sr. Nicolás Sierra<br>
+        Vocales: Sra. Albina S. de Píccoli, Sr. Francisco Baudrino, Sr. Salomón F. Rad, Sra. Elisa C. de Mezzadra, Sr. Viviano Carrizo.<br>
+        Vocales Suplentes: Srta. Ana María Rambaldo, Sr. Humberto Rigalli, Sra. María T. de De María, Sr. Remigio Arlfo, Sra. Julia R. de Righi.<br>
+        Revisadores de Cuenta: Carmen Riera y Argentina Godoy.</p>
+
+        <h4>1947</h4>
+        <p>14/4<br> Por falta de salones en la Escuela Técnica de Oficios de la Nación pasan a funcionar 1º, 2º, 3º año por la mañana y 4º y 5º año por la tarde.</p>
+        <p>25/5<br> Previa autorización del Ministerio se procedió a bendecir la bandera donada por dicha repartición...</p>
+
+        <h4>1953</h4>
+        <p>Se inauguró el nuevo edificio con la ayuda del Batallón de Ingenieros de Construcción 121 de Santo Tomé.</p>
+
+        <h4>1960</h4>
+        <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios...</p>
+      </div>
+
+      <!-- Misión -->
+      <div class="tab-pane fade" id="mision" role="tabpanel">
+        <h2 class="fw-bold text-primary mb-4">Misión</h2>
+        <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
+          Tratamos de que nuestra escuela: 
+          <ul>
+            <li>Sea el ámbito donde la inteligencia le de poder a a la verdad, a través del aprendizaje</li>
+            <li> Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice serenamente con la solidaridad, la ayuda al otro y el espíritu de servicio donde básicamente el respeto a la persona humana, respeta la convivencia escolar, las relaciones entre los pares y la comunicación entre profesores y alumnos. Buscamos que la suma de éstas actitudes genere un clima de respeto, alegría, trabajo, esfuerzo, estudio, solidarida, compañerismo, susceptibles de influir positivamente en cada uno de los mienbros de la comunidad educativa.</p>
+      </div>
+
+      <!-- Objetivos -->
+      <div class="tab-pane fade" id="objetivos" role="tabpanel">
+        <h2 class="fw-bold text-success mb-4">Objetivos</h2>
+        <ul>
+          <h5>Orientar:</h5>
+            <p>para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.</p>
+            <h5>Capacitar:</h5> 
+            <p>el dominio de un conjunto de elemnetos culturales instrumentales que para nuestro tiempo y para las condiciones presumibles del futuro inmediato resultan absolutamente indispensables.</p>
+            <h5>Formar:</h5>
+            <p>personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar cívica y cultural.</p>
+              <br>
+             <p> Para lograr esos objetivos, la escuela debe abandonar definitivamente su pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.</p>
+              
+            <p> Se tenderá entonces a la formación de hombres y mujeres hábiles y concientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida, impidiendo dentro de la esfera de acción de cada uno de ellos, todo fraude ó práctica dolosa que redunde en perjuicio del bien común.</p>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="d-md-flex py-1 mt-1 align-items-center border-top">
+    <!-- Logo --> 
+   <div class="col-md-4 text-center mb-3 mb-md-0">
+     <a href="pagina_principal1.html"><img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo" width="70" class="me-2"></a>
+   </div>
+   <!-- Texto institucional -->
+   <div class="col-md-4 text-center mb-3 mb-md-0">
+     <p class="mb-1">&copy; 2024 Escuela Superior de Comercio Nº44</p>
+     <p class="mb-0">
+       Sarmiento 755 (2252) Gálvez - Santa Fe <br>
+       Tel: +54 (03404) 481266 | 481096
+     </p>
+   </div>
+   <!-- Google Maps miniatura -->
+   <div class="col-md-4 text-center">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3382.5281387684063!2d-61.224430024918526!3d-32.027893173985674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b58c7b4aecb8a5%3A0xe613ed4ecca003b0!2sEscuela%20Superior%20de%20Comercio%20N%C2%BA%2044!5e0!3m2!1ses-419!2sar!4v1758392708313!5m2!1ses-419!2sar" width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   </div>
+ 
+
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script dinámico -->
+  <script>
+    const heroImg = document.getElementById('hero-img');
+    const heroTitle = document.getElementById('hero-title');
+
+    const sectionData = {
+      historia: {
+        img: "/Imagenes/imagen1.png",
+        title: "Nuestra Historia"
+      },
+      mision: {
+        img: "/Imagenes/imagen2.png",
+        title: "Nuestra Misión"
+      },
+      objetivos: {
+        img: "/Imagenes/imagen3.png",
+        title: "Nuestros Objetivos"
+      }
+    };
+
+    document.querySelectorAll('#myTab button').forEach(tab => {
+      tab.addEventListener('shown.bs.tab', e => {
+        const target = e.target.getAttribute('data-bs-target').substring(1);
+        heroImg.src = sectionData[target].img;
+        heroTitle.textContent = sectionData[target].title;
+      });
+    });
+  </script>
 </body>
 </html>
