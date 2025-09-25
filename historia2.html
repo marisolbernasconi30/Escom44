@@ -4,22 +4,164 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escom44</title>
+    <style>
+    .hero {
+  position: relative;       /* Necesario para posicionar hijos dentro */
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;         /* evita que algo sobresalga */
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* para que la imagen llene el espacio */
+  filter: brightness(0.6);  /* oscurece un poco la foto para resaltar el texto */
+}
+
+.hero h1 {
+  position: absolute;       /* se coloca sobre la imagen */
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+
+    /* Contenedor de pestañas */
+    .tab-content {
+      background: #fff;
+      border-radius: 0 0 8px 8px;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Subtítulos (años) */
+    #historia h4 {
+      margin-top: 1.5rem;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    /* Imágenes de historia */
+    .historia-img {
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin-bottom: 1rem;
+    }
+      </style>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
     <!-- en el div inferior se inserta el main-menu o menu de navegación (con la opcion de inicio, oferta academica, etc.)-->
     <div id="menu-container"></div>
-    <h1>Hola</h1>
+        <div id="menu-container"> </div>
+            <div class="Historia">
     
-    <!-- aqui se inserta el contenido de la pagina en cuestión (nivel medio, superior, preguntas frecuentes, etc.)-->
+    <div class="container mt-4">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button" role="tab">Historia</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button" role="tab">Misión</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button" role="tab">Objetivos</button>
+          </li>
+        </ul>
     
-    
-    
-    <!--en el div inferior se inserta el footer o pie de página-->
-    <div id="footer-container"></div>
+        <div class="hero">
+            <img src="/Imagenes/imagen1.png" alt="Historia">
+            <h1>Nosotros</h1>
+          </div>
+          
+        
+          <!-- Secciones -->
+          <div class="container mt-4">
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+              <li class="nav-item">
+                <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
+              </li>
+            </ul>
+        
+            <div class="tab-content" id="myTabContent">
+        
+              <!-- Historia -->
+              <div class="tab-pane fade show active" id="historia" role="tabpanel">
+                <div class="tabla">
+                  <table>
+                    <tr>
+                      <td> <h4>1943</h4><br>
+                <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
+                  Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
+        
+                <h4>1945</h4> <br>
+                      <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p></td>
+                      <th><img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" height="450" width="550"></th>
+                      
+                    </tr>
+                  </table>
+                  
+                  
+                </div>
+                <h4>1946</h4>
+                        <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
+                      Asesora: Sra. Nelly T. Q. de Riveros<br>
+                      Presidente: Sr. Osvaldo Lotto<br>
+                      Vice-Presidente: Sr. Félix Mainetti<br>
+                      Secretario: Sr. Miguel Zapata<br>
+                      Pro-Secretario: Hermógenes Acuña<br>
+                      Tesorero: Sr. Antonio Trudo<br>
+                      Pro-Tesorero: Sr. Nicolás Sierra<br>
+                      Vocales: Sra. Albina S. de Píccoli, Sr. Francisco Baudrino, Sr. Salomón F. Rad, Sra. Elisa C. de Mezzadra, Sr. Viviano Carrizo.<br>
+                      Vocales Suplentes: Srta. Ana María Rambaldo, Sr. Humberto Rigalli, Sra. María T. de De María, Sr. Remigio Arlfo, Sra. Julia R. de Righi.<br>
+                      Revisadores de Cuenta: Carmen Riera y Argentina Godoy.</p>
+                      <h4>1947</h4>
+                      <p>14/4<br> Por falta de salones en la Escuela Técnica de Oficios de la Nación pasan a funcionar 1º, 2º, 3º año por la mañana y 4º y 5º año por la tarde.</p>
+                      <p>25/5<br> Previa autorización del Ministerio se procedió a bendecir la bandera donada por dicha repartición, acto en el que se realizó una misa de campaña a cargo del Pbro. Juan Giampoli, profesor de religión, quien dirigió unas palabras además del profesor Julio Cesar Arri.</p>
+                <h4>1953</h4>
+                <p>Se inauguró el nuevo edificio con la ayuda del Batallón de Ingenieros de Construcción 121 de Santo Tomé.</p>
+                <h4>1960</h4><br>
+                <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
+                  Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
+        
+                <h4>1964</h4> <br>
+                      <p>
+                        <h4>1964</h4> <br>
+                      <p>
+              </div>
 
-    <!--este script inserta el codigo html del main-menu y footer-->
-    <script src="script-general-sheet.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+              <!-- Misión -->
+              <div class="tab-pane fade" id="mision" role="tabpanel">
+                <h2 class="fw-bold text-primary mb-4">Nuestra Misión</h2>
+                <p>Brindar formación integral a nuestros estudiantes, fomentando valores éticos y ciudadanos, preparándolos para la inserción laboral y el acceso a estudios superiores.</p>
+              </div>
+        
+              <!-- Objetivos -->
+              <div class="tab-pane fade" id="objetivos" role="tabpanel">
+                <h2 class="fw-bold text-success mb-4">Nuestros Objetivos</h2>
+                <ul>
+                  <li>Promover la excelencia académica.</li>
+                  <li>Desarrollar el pensamiento crítico y creativo.</li>
+                  <li>Fomentar la participación activa en la comunidad.</li>
+                  <li>Reforzar el compromiso social de los estudiantes.</li>
+                </ul>
+              </div>
+        
+            </div>
+          </div>
+        
+          <!-- Bootstrap JS -->
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
