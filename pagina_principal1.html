@@ -10,12 +10,10 @@
 </head>
 <body>
 <!-- ESTO ES EL LA BARRA DE NAVEGACION DE ARRIBA DE TODO -->
-
 <div id="menu-container"></div>
-
+<!-- Carrucel -->
 <div id="carouselExampleCaptions" class="carousel slide position-relative">
-
-<!-- Encabezado superpuesto -->
+<!-- Texto fijo sobre el carrucel -->
   <div class="row position-absolute top-50 start-50 translate-middle w-75 mx-5 align-items-center justify-content-between" style="z-index: 10;">
   <h1 class="col-6 banner-text">
     ¡Conoce nuestras tecnicaturas!
@@ -25,16 +23,12 @@
     <span style="color: #fe6734;">Les damos la bienvenida</span> a una institución que crece
   </h1>
 </div>
-
-
-
-  <!-- Indicadores -->
+<!-- Indicadores -->
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
-
   <!-- Slides -->
   <div class="carousel-inner">
     <div class="carousel-item active">
@@ -56,7 +50,6 @@
       </div>
     </div>
   </div>
-
   <!-- Controles -->
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -66,13 +59,9 @@
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
-
 </div>
-
-
 <!-- esta es una prueba de las tarjetas utilizando bootstrap-->
 <!-- este seria las tarjetas de nivel secundario y la de nivel superior-->
-
 <div class="row mt-2">
   <div class="col-6">
     <div class="card text-white">
@@ -93,7 +82,6 @@
   </div>
 </div>
 <!-- FIN DE LAS TARJETAS NIVEL SUPERIOR Y MEDIO-->
-
 <!-- ESTO ES EL TEXTO DE LA ESCUELA-->
 <div class="row">
   <!-- Franja superior -->
@@ -111,7 +99,6 @@
        desarrolle sus talentos y se prepare para enfrentar los desafíos del mundo con responsabilidad y ética.</p>
   </div>
 </div>
-
 <!-- ACA TERMINAN LOS TEXTOS -->
 <!-- ACA EMPIEZA LA IMAGEN CON EL TEXTO -->
 <div class="container-fluid text-white text-center position-relative py-5 px-3 py-md-5 px-md-5" 
@@ -407,7 +394,7 @@
 <h2 class="m-5 text-center">Galería de Fotos</h2>
 
 <!-- Miniaturas -->
-<div class="row">
+<div class="row" id="galeria">
   <div class="col-4">
     <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" 
          class="img-fluid rounded zoom" style="cursor:pointer;" 

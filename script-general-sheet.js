@@ -50,8 +50,8 @@ document.getElementById("menu-container").innerHTML = `
           <a class="nav-link dropdown-toggle" href="#" id="institucionDropdown" role="button" data-bs-toggle="dropdown">Institución</a>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="historia2.html">Historia</a></li>
-            <li><a class="dropdown-item" href="#">Secretaría</a></li>
-            <li><a class="dropdown-item" href="#">Recorrer Institución</a></li>
+            <li><a class="dropdown-item disabled" href="#">Secretaría</a></li>
+            <li><a class="dropdown-item disabled" href="#">Recorrer Institución</a></li>
           </ul>
         </li>
 
@@ -64,8 +64,8 @@ document.getElementById("menu-container").innerHTML = `
         </li>
 
         <li class="nav-item"><a class="nav-link" href="docentes4.html">Docentes</a></li>
-        <li class="nav-item"><a class="nav-link" href="noticias">Eventos</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#noticias">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
       </ul>
     </div>
 
