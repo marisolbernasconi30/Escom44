@@ -8,21 +8,15 @@ document.getElementById("menu-container").innerHTML = `
     
     <!-- Iconos -->
     <div class="d-flex align-items-center">
-    <i class="bi bi-telephone p-1"></i></i>+54(03404)481266/481096
-    <a class="nav-link px-2" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank"><i class="bi bi-geo-alt-fill p-1"></i>Sarmiento 755- Gálvez, Santa Fe</a>
+    <i class="bi bi-envelope px-1"> escom44@cegnet.com.ar</i>
+    <i class="bi bi-telephone px-1"> +54(03404)481266/481096</i>
+    <a class="nav-link" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
+      <i class="bi bi-geo-alt-fill px-1"> Sarmiento 755- Gálvez, Santa Fe</i></a>
     </div>
     
-    <div class="d-flex">
-    <!-- Accesos -->
-    <a class="nav-link px-1 border-end" href="#">Contacto</a>
-    <a class="nav-link px-1 border-end" href="biblioteca8.html">Ingresantes</a>
-    <a class="nav-link px-1 border-end" href="preguntas_frecuentes9.html">Preguntas Frecuentes</a>
-    </div>
-
     <div class="d-flex align-items-center">
     <a class="nav-link px-2" href="https://www.facebook.com/escom.galvez" target="_blank"><i class="bi bi-facebook" style="font-size:1rem; color:#1877F2;"></i></a>
     <a class="nav-link px-2" href="https://www.instagram.com/escom44/" target="_blank"><i class="bi bi-instagram" style="font-size:1rem; color:#E4405F;"></i></a>
-    <a class="nav-link px-2" href="#"><i class="bi bi-globe"></i> ES</a>
     <a class="nav-link px-2" href="#"><i id="themeToggle" class="bi bi-moon-fill" role="button" style="font-size: 1rem; cursor: pointer;"></i></a>
     </div>
 
