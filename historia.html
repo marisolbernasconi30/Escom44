@@ -8,7 +8,8 @@
   <style>
     .hero {
       position: relative;
-
+      height: 320px;
+      overflow: hidden;
     }
 
     .hero img {
@@ -16,9 +17,20 @@
       height: 100%;
       object-fit: cover;
       filter: brightness(0.6);
+      display: block;
+    }
 
+    .hero .hero-title {
+      position: absolute;
+      left: 1.5rem;
+      bottom: 1.2rem;
+      color: #fff;
+      z-index: 2;
+      margin: 0;
+      font-size: 2rem;
+    }
 
-    .tab content {
+    .tab-content {
       background: #fff;
       width: 100%;
       padding: 2rem;
@@ -27,71 +39,113 @@
     }
 
     #historia h4 {
-
       margin-bottom: 1rem;
     }
-  </style>
 
+    .historia-img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Navbar dinámica -->
-
+  <!-- Navbar / menú (contenedor vacío para que lo puedas rellenar dinámicamente) -->
   <div id="menu-container"></div>
+
+  <!-- Pestañas de navegación -->
+  <div class="container py-3">
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="tab-historia" data-bs-toggle="tab" data-bs-target="#historia" type="button" role="tab" aria-controls="historia" aria-selected="true">Historia</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-mision" data-bs-toggle="tab" data-bs-target="#mision" type="button" role="tab" aria-controls="mision" aria-selected="false">Misión</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-objetivos" data-bs-toggle="tab" data-bs-target="#objetivos" type="button" role="tab" aria-controls="objetivos" aria-selected="false">Objetivos</button>
+      </li>
+    </ul>
+  </div>
 
   <!-- Hero dinámico -->
   <div class="hero">
-    <img id="hero-img" src="escu.png" alt="Sección">
-    <h1 id="hero-title">Nuestra Historia</h1>
+    <!-- Ajusta la ruta de la imagen según tu servidor / proyecto -->
+    <img id="hero-img" src="/Imagenes/escu.png" alt="Sección">
+    <h1 id="hero-title" class="hero-title">Nuestra Historia</h1>
   </div>
 
- <h1 id="hero-title">Nuestra Historia</h1>
+  <div class="container my-5">
+    <div class="tab-content">
 
       <!-- Historia -->
-      <div class="tab-pane fade show active" id="historia" role="tabpanel">
+      <div class="tab-pane fade show active" id="historia" role="tabpanel" aria-labelledby="tab-historia">
         <div class="row align-items-start mt-4">
           <div class="col-md-7">
             <h2 class="fw-bold text-danger mb-4">Historia</h2>
+
             <h4>1943</h4>
-            <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
-              Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
+            <p>
+              Comienza el 1er Año en la Escuela de Artes y Oficios de la Nación bajo la dirección del Sr. Ignacio Sancho siendo Secretario Justo A. Diana. Por la cantidad de inscriptos debió tomarse examen y se seleccionaron los 40 mejores.
+            </p>
 
             <h4>1945</h4>
-            <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
+            <p>
+              Fue separada de la Escuela de Artes y Oficios (hoy E.N.E.T Nº1). El 24/12 toma posesión del cargo la directora de la Escuela Nacional de Comercio, la Sra. Nelly Tascheret de Riveros.
+            </p>
+
+            <h4>1946</h4>
+            <p>...</p>
+
+            <h4>1960</h4>
+            <p>...</p>
           </div>
+
           <div class="col-md-5">
             <img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" class="img-fluid historia-img" alt="Foto antigua">
           </div>
-
         </div>
+      </div>
 
-        <h4>1946</h4>
-      <h4>1960</h4>
-      <div class="tab-pane fade" id="mision" role="tabpanel">
+      <!-- Misión -->
+      <div class="tab-pane fade" id="mision" role="tabpanel" aria-labelledby="tab-mision">
         <h2 class="fw-bold text-primary mb-4">Misión</h2>
-        <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
-          Tratamos de que nuestra escuela: </p>
+        <p>
+          En la educación actual tratamos de mirar al futuro en el presente, sin diseñar el pasado, pero definiendo en cada día ese futuro. Revalorizamos los procesos formativos que, más allá de la educación intelectual y técnico-profesional, atienden a todas las dimensiones de la persona.
+        </p>
+        <p>Tratamos de que nuestra escuela:</p>
         <ul>
-          <li>Sea el ámbito donde la inteligencia le de poder a a la verdad, a través del aprendizaje</li>
-          <li>Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice serenamente con la solidaridad, la ayuda al otro y el espíritu de servicio donde básicamente el respeto a la persona humana, respeta la convivencia escolar, las relaciones entre los pares y la comunicación entre profesores y alumnos. Buscamos que la suma de éstas actitudes genere un clima de respeto, alegría, trabajo, esfuerzo, estudio, solidarida, compañerismo, susceptibles de influir positivamente en cada uno de los mienbros de la comunidad educativa.</li>
+          <li>Sea el ámbito donde la inteligencia dé poder a la verdad, a través del aprendizaje.</li>
+          <li>
+            Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice con la solidaridad, la ayuda al otro y el espíritu de servicio; donde básicamente el respeto a la persona humana favorezca la convivencia escolar y la comunicación entre profesores y alumnos.
+          </li>
         </ul>
       </div>
 
       <!-- Objetivos -->
-      <div class="tab-pane fade" id="objetivos" role="tabpanel">
+      <div class="tab-pane fade" id="objetivos" role="tabpanel" aria-labelledby="tab-objetivos">
         <h2 class="fw-bold text-success mb-4">Objetivos</h2>
         <h5>Orientar:</h5>
-        <p>para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.</p>
-        <h5>Capacitar:</h5> 
-        <p>el dominio de un conjunto de elemnetos culturales instrumentales que para nuestro tiempo y para las condiciones presumibles del futuro inmediato resultan absolutamente indispensables.</p>
+        <p>
+          Para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.
+        </p>
+
+        <h5>Capacitar:</h5>
+        <p>
+          El dominio de un conjunto de elementos culturales instrumentales que para nuestro tiempo y para las condiciones del futuro inmediato resultan indispensables.
+        </p>
+
         <h5>Formar:</h5>
-        <p>personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar cívica y cultural.</p>
-        <br>
-        <p>Para lograr esos objetivos, la escuela debe abandonar definitivamente su pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.</p>
-        <p>Se tenderá entonces a la formación de hombres y mujeres hábiles y concientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida, impidiendo dentro de la esfera de acción de cada uno de ellos, todo fraude ó práctica dolosa que redunde en perjuicio del bien común.</p>
+        <p>
+          Personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar, cívica y cultural.
+        </p>
 
-
-
+        <p>
+          Para lograr esos objetivos, la escuela debe abandonar la pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.
+        </p>
+        <p>
+          Se tenderá a la formación de hombres y mujeres hábiles y conscientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida.
+        </p>
       </div>
 
     </div>
@@ -101,39 +155,45 @@
   <div id="footer-container"></div>
 
   <!-- Scripts -->
-
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script-general-sheet.js"></script>
 
   <script>
-    const heroImg = document.getElementById('hero-img');
-    const heroTitle = document.getElementById('hero-title');
+    (function () {
+      const heroImg = document.getElementById('hero-img');
+      const heroTitle = document.getElementById('hero-title');
 
-    const sectionData = {
-      historia: {
-        img: "/Imagenes/escu.png",
-        title: "Nuestra Historia"
-      },
-      mision: {
-         title: "Formar:"
-      },
-      objetivos: {
-        img: "/Imagenes/imagen3.png",
-        
-        title: "Nuestros Objetivos"
-      },
-    };
+      const sectionData = {
+        historia: {
+          img: "/Imagenes/escu.png",
+          title: "Nuestra Historia"
+        },
+        mision: {
+          img: "/Imagenes/imagen-mision.png",
+          title: "Misión"
+        },
+        objetivos: {
+          img: "/Imagenes/imagen3.png",
+          title: "Nuestros Objetivos"
+        }
+      };
 
+      // Escucha los eventos 'shown.bs.tab' de los botones del tab
+      document.querySelectorAll('#myTab button').forEach(tab => {
+        tab.addEventListener('shown.bs.tab', e => {
+          // data-bs-target o href pueden contener '#id'
+          const targetAttr = e.target.getAttribute('data-bs-target') || e.target.getAttribute('href');
+          const target = targetAttr ? targetAttr.replace(/^#/, '') : null;
 
-    document.querySelectorAll('#myTab button').forEach(tab => {
-      tab.addEventListener('shown.bs.tab', e => {
-        const target = e.target.getAttribute('data-bs-target').substring(1);
-        heroImg.src = sectionData[target].img;
-        heroTitle.textContent = sectionData[target].title;
+          if (target && sectionData[target]) {
+            if (sectionData[target].img) heroImg.src = sectionData[target].img;
+            if (sectionData[target].title) heroTitle.textContent = sectionData[target].title;
+          }
+        });
       });
-    });
-  </script>
-</body>
 
+    })();
+  </script>
+
+</body>
 </html>
