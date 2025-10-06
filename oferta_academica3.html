@@ -9,9 +9,9 @@
 
   <!-- Font Awesome (para usar iconos como fa-computer, fa-gear, etc.) -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <title>Tarjetas - Ejemplo</title> <!-- Título de la pestaña del navegador -->
-
+  <link rel="stylesheet" href="style-general-sheet.css">
   <!-- CSS propio (mínimo necesario) -->
   <style>
     .custom-card {
@@ -42,13 +42,21 @@
     }
   </style>
 </head>
+<body style="padding-top: 100px;">
 
-<!-- en el div inferior se inserta el main-menu o menu de navegación (con la opcion de inicio, oferta academica, etc.)-->
- <div id="menu-container"></div>
+  <!-- en el div inferior se inserta el main-menu o menu de navegación (con la opcion de inicio, oferta academica, etc.)-->
+  <div id="menu-container"></div>
 
-<body class="bg-light"> <!-- Fondo gris claro usando utilidad de Bootstrap -->
+  <!-- Banner -->
+  <div class="position-relative">
+    <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1920x800.webp" class="w-100 h-100 object-fit-cover" alt="">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+    <div class="position-absolute top-50 start-50 translate-middle text-white">
+      <h1 class="banner-text">Nivel Superior</h1>
+    </div>
+  </div>
 
-<div class="container my-5"> <!-- Contenedor Bootstrap con margen vertical -->
+  <div class="container my-5"> <!-- Contenedor Bootstrap con margen vertical -->
   <div class="row g-4"> <!-- Fila con separación (gutter) de 4 -->
 
     <!-- TARJETA 1 -->
@@ -122,7 +130,7 @@
                 Este técnico estará capacitado para comprender e interpretar fines, negocios o actividades de una organización, analizar los procesos que se llevan a cabo, averiguar las necesidades de información, proponer mejoras, especificar requisitos de software, redactar manuales y procedimientos, y apoyar la puesta en marcha de sistemas, actuando de nexo entre usuarios de la organización y el grupo de proyecto.
               </p>
               <div class="text-center"> <!-- Botón centrado -->
-                <a href="tecnicatura_analisis.html" class="btn btn-primary">MÁS INFORMACIÓN</a>
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gestion">MÁS INFORMACIÓN</a>
               </div>
             </div>
           </div>
@@ -132,41 +140,277 @@
     </div> <!-- Fin columna -->
 
   </div> <!-- Fin fila -->
-</div> <!-- Fin contenedor -->
+  </div> <!-- Fin contenedor -->
 
-<!-- boton de intranet -->
-<div class="text-center">
- <a href="https://www.escom44.com.ar/superior/login/index.php" button type="button" class="btn btn-primary btn-lg">Acceso a Intranet</a>
-</div>
+  <div class="modal" id="gestion" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- ACA EMPIEZA LA IMAGEN CON EL TEXTO -->
+<div class="container-fluid text-white text-center position-relative py-5 px-3 py-md-5 px-md-5" 
+     style="background-image: url('Imagenes/imagen_analisis_presentacion.jpg'); 
+            background-size: cover; 
+            background-position: center;">
+  
+  <!-- Overlay oscuro -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.5);">
+  </div>
 
-
-<!-- Galería de fotos -->
-<div class="container my-5">
-  <h2 class="mb-4 text-center">Galería de Fotos</h2>
-  <div class="row justify-content-center g-3 gallery">
-    <div class="col-6 col-md-6 col-lg-4">
-      <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" alt="Patio Escuela Comercio Vacio" class="img-fluid rounded zoom">
-    </div>
-    <div class="col-6 col-md-6 col-lg-4">
-      <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/sum.webp" alt="Salon de usos multiples" class="img-fluid rounded zoom">
-    </div>
-    <div class="col-6 col-md-6 col-lg-4">
-      <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/Patio.webp" alt="Patio Escuela Comercio con personas" class="img-fluid rounded zoom">
-    </div>
+  <!-- Contenido -->
+  <div class="position-relative">
+    <h1 class="display-3 fw-bold">
+      ANÁLISIS FUNCIONAL DE SISTEMAS INFORMÁTICOS
+    </h1>
   </div>
 </div>
 
 
+<!-- ESTE ES EL INICIO DEL ACORDEÓN CON BOOTSTRAP-->
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Esta tecnicatura te capacita para:
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> 
+        ✓ Relevar necesidades de información de los usuarios para establecer los requerimientos del sistema. <br>
+        ✓ Interpretar el proceso del negocio o actividad objeto del sistema para comprenderlo y desarrollar modelos que representen la necesidad de la organización y su operatoria. <br>
+        ✓ Definir el alcance funcional del proceso o sistema, tomando en cuenta las prioridades establecidas y estimar su tamaño para establecer una línea de base para el proyecto. <br>
+        ✓ Transferir los requisitos de software al resto del equipo para facilitar su comprensión e implementación en artefactos de software. <br>
+        ✓ Administrar los requerimientos y las solicitudes de cambio de los requisitos de software.
+        ✓ Generar propuestas innovadoras y/o emprendimientos productivos propios del ámbito de la gestión de infraestructura de TI. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Podes desempeñarte en:
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       ✓ Junto a consultores y analistas del negocio, en la obtención de necesidades o requerimientos de sistemas informáticos, detectar oportunidades y sugerir mejoras en los procesos del negocio, definir alcances del producto de software a desarrollar y elaborar especificaciones de los requisitos a cumplir por el software. <br>
+       ✓ Asesor de empresas públicas y privadas sobre cómo mejorar sus procesos de negocios para adaptarlos a nuevas normativas o requerimientos del mercado o de clientes, identificar oportunidades de innovación para optimizar actividades o necesidades de información que conduzcan a cambios organizativos o informatización de sistemas. <br>
+       ✓ Desarrollando o adaptando software. <br>
+       ✓ En instituciones educativas públicas o privadas, laboratorios de informática, como docentes de asignaturas específicas. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Que me ofrece la Escuela Superior de Comercio:
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        En lo Institucional, con respecto a esta carrera, una sólida trayectoria con infraestructura dotada técnicamente con los requerimientos educativos de avanzada y respaldada por Recursos Humanos de probada competencia en su área específica profesional. Curso de nivelación a realizarse en el mes de Marzo, en donde el alumno entra en contacto con las distintas asignaturas de 1° año y comienza a insertarse en el mundo informático. <br>
+        La Escuela Superior de Comercio cuenta para el uso de sus distintas unidades académicas con amplias aulas para el desarrollo de actividades específicas. Laboratorios de Informática. Videoteca. Sala multimedia. Biblioteca con acceso a Internet en forma gratuita durante todo el día. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+        Por qué elegir esta Carrera:
+      </button>
+    </h2>
+    <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+      Brindamos una sólida formación integral en el desarrollo de software, diseño de sitios web, manejo de bases de datos y sistemas administrativos contables, lo que permite insertarse en cualquier tipo de empresa. <br>
+      Preparamos profesionales que saben Interpretar el entorno económico de los negocios, utilizar herramientas informáticas aplicadas a la dinámica empresarial, analizar e interpretar aspectos organizativos y administrativos generales de las organizaciones, sus mecanismos y procesos. <br>
+      </div>
+    </div>
+  </div>
 
-<!--en el div inferior se inserta el footer o pie de página-->
-<div id="footer-container"></div>
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+        Horario de clases:
+      </button>
+    </h2>
+    <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Lunes a Viernes de 18:30 a 22:40 hs</div>
+    </div>
+  </div>
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
+        Requisitos:
+      </button>
+    </h2>
+    <div id="flush-collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <ul class="list-unstyled">
+                <li>✓ Título Secundario</li>
+                <li>✓ Certificado de Salud (Oficial) </li>
+                <li>✓ Documento de Identidad </li>
+                <li>✓ 2 Fotos carnet 4 x 4</li>
+                <li>✓ Partida de Nacimiento</li>
+                <li>✓ Declaración Policial de Domicilio</li>
+              </ul>
+    </div>
+  </div>  
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSeven" aria-expanded="false" aria-controls="flush-collapseSeven">
+        ¿Cuáles son las asignaturas?:
+      </button>
+    </h2>
+    <div id="flush-collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+        <div class="accordion-body">
 
-<!--este script inserta el codigo html del main-menu y footer-->
- <script src="script-general-sheet.js"></script>
- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+          <!-- Botones (nav-pills) -->
+          <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-1-tab" data-bs-toggle="pill" data-bs-target="#pills-1" type="button" role="tab" aria-controls="pills-1" aria-selected="true">
+                1° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-2-tab" data-bs-toggle="pill" data-bs-target="#pills-2" type="button" role="tab" aria-controls="pills-2" aria-selected="false">
+                2° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-3-tab" data-bs-toggle="pill" data-bs-target="#pills-3" type="button" role="tab" aria-controls="pills-3" aria-selected="false">
+                3° Año
+              </button>
+            </li>
+          </ul>
 
+          <!-- Contenido de cada año -->
+          <div class="tab-content text-center" id="pills-tabContent">
+            <!-- Materias 1er año -->
+            <div class="tab-pane fade show active" id="pills-1" role="tabpanel" aria-labelledby="pills-1-tab">
+              <ul class="list-unstyled">
+                <li>Comunicación</li>
+                <li>Unidad de Definición Institucional I</li>
+                <li>Matemática</li>
+                <li>Inglés Técnico I</li>
+                <li>Arquitectura de Computadoras</li>
+                <li>Gestión de Software I</li>
+                <li>Psicosociología de las Organizaciones</li>
+                <li>Modelos de Negocios</li>
+                <li>Análisis de Sistemas Organizacionales</li>
+              </ul>
+            </div>
 
-<!-- Bootstrap Bundle con Popper: necesario para que collapse funcione -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+            <!-- Materias 2do año -->
+            <div class="tab-pane fade" id="pills-2" role="tabpanel" aria-labelledby="pills-2-tab">
+              <ul class="list-unstyled">
+                <li>Problemáticas Socio Contemporáneas</li>
+                <li>Unidad de Definición Institucional II</li>
+                <li>Inglés Técnico II</li>
+                <li>Estadística</li>
+                <li>Innovación y Desarrollo Emprendedor</li>
+                <li>Gestión de Software II</li> 
+                <li>Desarrollo de Sistemas</li>
+                <li>Estrategias de Negocios</li>
+                <li>Práctica Profesionalizante I</li>
+              </ul>
+            </div>
+            <!-- Materias 3er año -->
+            <div class="tab-pane fade" id="pills-3" role="tabpanel" aria-labelledby="pills-3-tab">
+              <ul class="list-unstyled">
+                <li>Ética y Responsabilidad Social</li>
+                <li>Derecho e Legislación Laboral</li>
+                <li>Desarrollo de Sistemas Web</li>
+                <li>Seguridad de Sistemas</li>
+                <li>Bases de Datos</li>
+                <li>Redes y Comunicaciones</li>
+                <li>Sistemas de Información Organizacional</li>
+                <li>Práctica Profesionalizante II</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Fin contenido -->
+        </div>
+    </div>
+</div>
+</div>
+      </div>
+      
+    </div>
+  </div>
+  </div>
+
+  <h2 class="m-5 text-center">Galería de Fotos</h2>
+
+  <!-- Miniaturas -->
+  <div class="row">
+  <div class="col-4">
+    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" 
+         class="img-fluid rounded zoom" style="cursor:pointer;" 
+         data-bs-toggle="modal" 
+         data-bs-target="#galeriaModal" 
+         data-bs-slide-to="0" 
+         data-bs-target="#carouselGaleria">
+  </div>
+  <div class="col-4">
+    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/sum.webp" 
+         class="img-fluid rounded zoom" style="cursor:pointer;" 
+         data-bs-toggle="modal" 
+         data-bs-target="#galeriaModal" 
+         data-bs-slide-to="1" 
+         data-bs-target="#carouselGaleria">
+  </div>
+  <div class="col-4">
+    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/Patio.webp" 
+         class="img-fluid rounded zoom" style="cursor:pointer;" 
+         data-bs-toggle="modal" 
+         data-bs-target="#galeriaModal" 
+         data-bs-slide-to="2" 
+         data-bs-target="#carouselGaleria">
+  </div>
+  </div>
+
+  <!-- Modal con carrusel -->
+  <div class="modal fade" id="galeriaModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body p-0">
+        <div id="carouselGaleria" class="carousel slide" data-bs-ride="false">
+          <div class="carousel-inner">
+            
+            <div class="carousel-item active">
+              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" class="d-block w-100" alt="...">
+            </div>
+            
+            <div class="carousel-item">
+              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/sum.webp" class="d-block w-100" alt="...">
+            </div>
+            
+            <div class="carousel-item">
+              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/Patio.webp" class="d-block w-100" alt="...">
+            </div>
+          
+          </div>
+          <!-- Controles -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselGaleria" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselGaleria" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <!--en el div inferior se inserta el footer o pie de página-->
+  <div id="footer-container"></div>
+
+  <!--este script inserta el codigo html del main-menu y footer-->
+  <script src="script-general-sheet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
