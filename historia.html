@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escom44</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      position: relative;
+
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.6);
+
+
+    .tab content {
+      background: #fff;
+      width: 100%;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+
+    #historia h4 {
+
+      margin-bottom: 1rem;
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- Navbar dinámica -->
+
+  <div id="menu-container"></div>
+
+  <!-- Hero dinámico -->
+  <div class="hero">
+    <img id="hero-img" src="escu.png" alt="Sección">
+    <h1 id="hero-title">Nuestra Historia</h1>
+  </div>
+
+ <h1 id="hero-title">Nuestra Historia</h1>
+
+      <!-- Historia -->
+      <div class="tab-pane fade show active" id="historia" role="tabpanel">
+        <div class="row align-items-start mt-4">
+          <div class="col-md-7">
+            <h2 class="fw-bold text-danger mb-4">Historia</h2>
+            <h4>1943</h4>
+            <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
+              Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
+
+            <h4>1945</h4>
+            <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
+          </div>
+          <div class="col-md-5">
+            <img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" class="img-fluid historia-img" alt="Foto antigua">
+          </div>
+
+        </div>
+
+        <h4>1946</h4>
+      <h4>1960</h4>
+      <div class="tab-pane fade" id="mision" role="tabpanel">
+        <h2 class="fw-bold text-primary mb-4">Misión</h2>
+        <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
+          Tratamos de que nuestra escuela: </p>
+        <ul>
+          <li>Sea el ámbito donde la inteligencia le de poder a a la verdad, a través del aprendizaje</li>
+          <li>Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice serenamente con la solidaridad, la ayuda al otro y el espíritu de servicio donde básicamente el respeto a la persona humana, respeta la convivencia escolar, las relaciones entre los pares y la comunicación entre profesores y alumnos. Buscamos que la suma de éstas actitudes genere un clima de respeto, alegría, trabajo, esfuerzo, estudio, solidarida, compañerismo, susceptibles de influir positivamente en cada uno de los mienbros de la comunidad educativa.</li>
+        </ul>
+      </div>
+
+      <!-- Objetivos -->
+      <div class="tab-pane fade" id="objetivos" role="tabpanel">
+        <h2 class="fw-bold text-success mb-4">Objetivos</h2>
+        <h5>Orientar:</h5>
+        <p>para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.</p>
+        <h5>Capacitar:</h5> 
+        <p>el dominio de un conjunto de elemnetos culturales instrumentales que para nuestro tiempo y para las condiciones presumibles del futuro inmediato resultan absolutamente indispensables.</p>
+        <h5>Formar:</h5>
+        <p>personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar cívica y cultural.</p>
+        <br>
+        <p>Para lograr esos objetivos, la escuela debe abandonar definitivamente su pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.</p>
+        <p>Se tenderá entonces a la formación de hombres y mujeres hábiles y concientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida, impidiendo dentro de la esfera de acción de cada uno de ellos, todo fraude ó práctica dolosa que redunde en perjuicio del bien común.</p>
+
+
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer dinámico -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script-general-sheet.js"></script>
+
+  <script>
+    const heroImg = document.getElementById('hero-img');
+    const heroTitle = document.getElementById('hero-title');
+
+    const sectionData = {
+      historia: {
+        img: "/Imagenes/escu.png",
+        title: "Nuestra Historia"
+      },
+      mision: {
+         title: "Formar:"
+      },
+      objetivos: {
+        img: "/Imagenes/imagen3.png",
+        
+        title: "Nuestros Objetivos"
+      },
+    };
+
+
+    document.querySelectorAll('#myTab button').forEach(tab => {
+      tab.addEventListener('shown.bs.tab', e => {
+        const target = e.target.getAttribute('data-bs-target').substring(1);
+        heroImg.src = sectionData[target].img;
+        heroTitle.textContent = sectionData[target].title;
+      });
+    });
+  </script>
+</body>
+
+</html>
