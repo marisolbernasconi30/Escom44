@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style-general-sheet.css">
 </head>
+
 <body style="padding-top: 100px;">
 
 <!-- ESTO ES EL LA BARRA DE NAVEGACION DE ARRIBA DE TODO -->
@@ -27,31 +28,16 @@
   </div>
   
   <!-- Indicadores -->
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  
   <!-- Slides -->
   <div class="carousel-inner">
     <div class="carousel-item active">
       <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 1 - 1920x800.webp" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <p>Some representative placeholder content for the first slide.</p>
-      </div>
     </div>
     <div class="carousel-item">
       <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 1920x800.webp" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <p>Some representative placeholder content for the second slide.</p>
-      </div>
     </div>
     <div class="carousel-item">
       <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1920x800.webp" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <p>Some representative placeholder content for the third slide.</p>
-      </div>
     </div>
   </div>
   
@@ -66,10 +52,9 @@
   </button>
 </div>
 
-
 <!-- esta es una prueba de las tarjetas utilizando bootstrap-->
 <!-- este seria las tarjetas de nivel secundario y la de nivel superior-->
-<div class="row mt-2">
+<div class="row mt-2 justify-content-between">
   <div class="col-6">
     <div class="card text-white">
       <img src="Imagenes/fb2d0655c5776b86b6626d24b50b5aef3506d529.jpg" class="card-img"  alt="Imagen">
@@ -91,16 +76,20 @@
 <!-- FIN DE LAS TARJETAS NIVEL SUPERIOR Y MEDIO-->
 
 <!-- ESTO ES EL TEXTO DE LA ESCUELA-->
-<div class="row">
+<div>
   <!-- Franja superior -->
-  <div class="col-12 text-center py-4" style="background-color: #f95c2d; color: white;">
+  <div class="text-center py-4" style="background-color: #f95c2d; color: white;">
     <h1 class="m-0 fw-bold text-uppercase fs-1">
       FORMAMOS JÓVENES CON VALORES, COMPROMISO Y FUTURO
     </h1>
   </div>
 
   <!-- Franja inferior -->
+<<<<<<< HEAD
   <div class="col-12 text-center py-5" style="background-color: #ffffff; color: black;">
+=======
+  <div class="text-center py-5">
+>>>>>>> 75dd0ed0e77ad9f0df87be812e817aa2a2c6a570
     <p>En la Escuela Superior de Comercio N° 44 creemos en una educación que transforma.</p>
     <p>Impulsamos la participación, el diálogo sincero y el compromiso de toda la comunidad educativa.</p>
     <p>Nuestro propósito es brindar una formación integral donde cada estudiante se sienta parte, 
@@ -135,7 +124,6 @@
 
   </div>
 </div>
-
 <!-- ACA TERMINA LA IMAGEN CON EL TEXTO -->
 
 <!-- INICIO DE LAS OTRAS TARJETAS CON BOOTSTRAP -->
@@ -764,6 +752,7 @@ Con Cámara de Industrias Metalúrgicas del Centro de la Provincia de Santa Fe t
   </div>
 </div>
 
+<<<<<<< HEAD
 <!-- Sección Noticias -->
 <h2 class="text-center mb-5" id="noticias">Noticias</h2>
 <section class="py-5 bg-light">
@@ -871,67 +860,187 @@ Con Cámara de Industrias Metalúrgicas del Centro de la Provincia de Santa Fe t
 
 
 
+=======
+>>>>>>> 75dd0ed0e77ad9f0df87be812e817aa2a2c6a570
 <!-- Sección galeria de imagenes -->
-<h2 class="m-5 text-center">Galería de Fotos</h2>
-<!-- Miniaturas -->
-<div class="row" id="galeria">
+<h2 class="m-5 text-center" id="galeria">Galería de Fotos</h2>
+
+<style>
+/* Altura fija solo para los carruseles custom */
+.custom-carousel .carousel-item img {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Título de la card */
+.card-title-top {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px 0 4px 0;
+}
+
+/* Descripción de la card */
+.card-desc {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  padding-bottom: 8px;
+}
+</style>
+
+<div class="row g-4">
+
+  <!-- Carrusel 1 -->
   <div class="col-4">
-    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" 
-         class="img-fluid rounded zoom" style="cursor:pointer;" 
-         data-bs-toggle="modal" 
-         data-bs-target="#galeriaModal" 
-         data-bs-slide-to="0" 
-         data-bs-target="#carouselGaleria">
-  </div>
-  <div class="col-4">
-    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/sum.webp" 
-         class="img-fluid rounded zoom" style="cursor:pointer;" 
-         data-bs-toggle="modal" 
-         data-bs-target="#galeriaModal" 
-         data-bs-slide-to="1" 
-         data-bs-target="#carouselGaleria">
-  </div>
-  <div class="col-4">
-    <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/Patio.webp" 
-         class="img-fluid rounded zoom" style="cursor:pointer;" 
-         data-bs-toggle="modal" 
-         data-bs-target="#galeriaModal" 
-         data-bs-slide-to="2" 
-         data-bs-target="#carouselGaleria">
-  </div>
-</div>
-<!-- Modal con carrusel, permite visualizar la imagen cliceada -->
-<div class="modal fade" id="galeriaModal" tabindex="-1">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-body p-0">
-        <div id="carouselGaleria" class="carousel slide" data-bs-ride="false">
-          <div class="carousel-inner">
-            
-            <div class="carousel-item active">
-              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/patio-2.webp" class="d-block w-100" alt="...">
-            </div>
-            
-            <div class="carousel-item">
-              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/sum.webp" class="d-block w-100" alt="...">
-            </div>
-            
-            <div class="carousel-item">
-              <img src="Imagenes/Imagenes Webp/Imagenes Nivel Medio/Patio.webp" class="d-block w-100" alt="...">
-            </div>
-          
+    <div class="card">
+      <div id="carousel1" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0008.jpg" class="card-img" alt="...">
           </div>
-          <!-- Controles -->
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselGaleria" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselGaleria" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-          </button>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0009.jpg" class="card-img" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0011.jpg" class="card-img" alt="...">
+          </div>
         </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title-top">Nodo central CEGnet</h5>
+        <p class="card-desc">Los alumnos del primer año de TSAFSI visitaron el nodo central de CEGnet</p>
       </div>
     </div>
   </div>
+
+  <!-- Carrusel 2 -->
+  <div class="col-4">
+    <div class="card">
+      <div id="carousel2" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/Imagenes PNG/Visita Cristaleria/Imagen de WhatsApp 2025-10-07 a las 00.42.32_f15060d1.jpg" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cristaleria/Imagen de WhatsApp 2025-10-07 a las 00.42.34_a3dc9ad9.jpg" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cristaleria/Imagen de WhatsApp 2025-10-07 a las 00.42.31_b4f301ec.jpg" class="card-img-top" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title-top">Viaje a San Carlos</h5>
+        <p class="card-desc">Realizado por estudiantes del terciario</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrusel 3 -->
+  <div class="col-4">
+    <div class="card">
+      <div id="carousel3" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/Imagenes PNG/Robotica/Robotica1.png" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Robotica/Robotica2.png" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Robotica/Robotica3.png" class="card-img-top" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel3" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel3" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title-top">Curso de impresión 3D y robótica</h5>
+        <p class="card-desc">Los alumnos de primer año de TSAFSI realizaron un curso de impresion 3D y robótica en las instalaciones del CeFoSe</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="row g-4" id="galeria">
+
+  <!-- Carrusel 4 -->
+  <div class="col-4">
+    <div class="card">
+      <div id="carousel1" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0008.jpg" class="card-img" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0009.jpg" class="card-img" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0011.jpg" class="card-img" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title-top">Nodo central CEGnet</h5>
+        <p class="card-desc">Los alumnos de primer año de TSAFSI visitaron el nodo central de CEGnet</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrusel 5 -->
+  <div class="col-4">
+    <div class="card">
+      <div id="carousel2" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0001.jpg" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0006.jpg" class="card-img-top" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="Imagenes/Imagenes PNG/Visita Cegnet/IMG-20251005-WA0007.jpg" class="card-img-top" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title-top">Galería 2</h5>
+        <p class="card-desc">Descripción única del carrusel 2</p>
+      </div>
+    </div>
+  </div>
+
+ 
+
 </div>
 
 
@@ -942,4 +1051,5 @@ Con Cámara de Industrias Metalúrgicas del Centro de la Provincia de Santa Fe t
 <script src="script-general-sheet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
