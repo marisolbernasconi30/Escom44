@@ -125,6 +125,14 @@
     <h1 class="display-3 fw-bold">
       ¿POR QUÉ ELEGIR NUESTRAS TECNICATURAS?
     </h1>
+    <!-- boton de intranet -->
+   
+    <div class="text-center">
+     <a href="https://www.escom44.com.ar/superior/login/index.php" class="banner-btn m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Intranet </a>
+     </div>
+    </div>
+
+
   </div>
 </div>
 
@@ -134,17 +142,35 @@
 <div class="container my-5">
   <div class="row">
 
-      <!-- Análisis de Sistemas -->
-    <div class="col-12 col-lg-6 mb-4">
-      <div class="card text-white h-100" 
+
+<!-- TARJETA 1 -->
+    <div class="col-12 col-md-6"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+      <div class="card text-black custom-card"
            style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis\ de\ sistemas.webp'); background-size: cover; background-position: center;">
-        <div class="card-body bg-dark bg-opacity-50">
-          <!-- el titulo de la tarjeta tambien es un boton-->
-          <div class="text-center">
-            <a href="#" class="fs-2 fw-bold text-white text-decoration-none link-underline-hover">Tecnicatura en Análisis Funcional de Sistemas Informáticos </a>
+           <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
+
+
+            <a class="fs-1 fw-bold text-black text-decoration-none "
+               data-bs-toggle="collapse" href="#collapseCard1" role="button"
+               aria-expanded="false" aria-controls="collapseCard1">
+               <!-- El título funciona como botón que abre/cierra el collapse -->
+              ANÁLISIS FUNCIONAL DE SISTEMAS INFORMÁTICOS
+            </a>
           </div>
-          <!-- lo que contiene la tarjeta-->
-          <ul class="list-unstyled">
+
+          <div class="collapse mt-3" id="collapseCard1">
+            <!-- Sección colapsable (se abre/cierra al hacer click en el título) -->
+
+            <div class="content-collapse"> <!-- Contenedor estilizado para el texto -->
+              
+                
+              <!-- lo que contiene la tarjeta-->
+          <ul class="list-unstyled mb-3 " >
             <li><i class="fa-solid fa-check"></i> ✓ Alta demanda laboral en el sector tecnológico.</li>
             <li><i class="fa-solid fa-check"></i> ✓ Prácticas profesionales en entornos reales de sistemas.</li>
             <li><i class="fa-solid fa-check"></i> ✓ Docentes capacitados en programación y redes.</li>
@@ -152,20 +178,376 @@
             <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
           </ul>
           <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
-        </div>
+              
+              
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#analisis">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- Fin card-body -->
+      </div> <!-- Fin card -->
+    </div> <!-- Fin columna -->
+
+
+
+  <div class="modal" id="analisis" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- ACA EMPIEZA LA IMAGEN CON EL TEXTO -->
+<div class="container-fluid text-white text-center position-relative py-5 px-3 py-md-5 px-md-5" 
+     style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis\ de\ sistemas.webp'); 
+            background-size: cover; 
+            background-position: center;">
+  
+  <!-- Overlay oscuro -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.5);">
+  </div>
+
+  <!-- Contenido -->
+  <div class="position-relative">
+    <h1 class="display-3 fw-bold">
+      ANÁLISIS FUNCIONAL DE SISTEMAS INFORMÁTICOS
+    </h1>
+  </div>
+</div>
+
+
+<!-- ESTE ES EL INICIO DEL ACORDEÓN CON BOOTSTRAP-->
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Esta tecnicatura te capacita para:
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> 
+        ✓ Relevar necesidades de información de los usuarios para establecer los requerimientos del sistema. <br>
+        ✓ Interpretar el proceso del negocio o actividad objeto del sistema para comprenderlo y desarrollar modelos que representen la necesidad de la organización y su operatoria. <br>
+        ✓ Definir el alcance funcional del proceso o sistema, tomando en cuenta las prioridades establecidas y estimar su tamaño para establecer una línea de base para el proyecto. <br>
+        ✓ Transferir los requisitos de software al resto del equipo para facilitar su comprensión e implementación en artefactos de software. <br>
+        ✓ Administrar los requerimientos y las solicitudes de cambio de los requisitos de software.
+        ✓ Generar propuestas innovadoras y/o emprendimientos productivos propios del ámbito de la gestión de infraestructura de TI. <br>
       </div>
     </div>
-    <!-- Gestión Industrial -->
-    <div class="col-12 col-lg-6 mb-4">
-      <div class="card text-white h-100" 
-           style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion\ Industrial.webp'); background-size: cover; background-position: center;">
-        <div class="card-body bg-dark bg-opacity-50">
-          <!-- el titulo de la tarjeta tambien es un boton-->
-          <div class="text-center">
-            <a href="#" class="fs-2 fw-bold text-white text-decoration-none link-underline-hover">Tecnicatura en Gestión Industrial</a>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Podes desempeñarte en:
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       ✓ Junto a consultores y analistas del negocio, en la obtención de necesidades o requerimientos de sistemas informáticos, detectar oportunidades y sugerir mejoras en los procesos del negocio, definir alcances del producto de software a desarrollar y elaborar especificaciones de los requisitos a cumplir por el software. <br>
+       ✓ Asesor de empresas públicas y privadas sobre cómo mejorar sus procesos de negocios para adaptarlos a nuevas normativas o requerimientos del mercado o de clientes, identificar oportunidades de innovación para optimizar actividades o necesidades de información que conduzcan a cambios organizativos o informatización de sistemas. <br>
+       ✓ Desarrollando o adaptando software. <br>
+       ✓ En instituciones educativas públicas o privadas, laboratorios de informática, como docentes de asignaturas específicas. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Que me ofrece la Escuela Superior de Comercio:
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        En lo Institucional, con respecto a esta carrera, una sólida trayectoria con infraestructura dotada técnicamente con los requerimientos educativos de avanzada y respaldada por Recursos Humanos de probada competencia en su área específica profesional. Curso de nivelación a realizarse en el mes de Marzo, en donde el alumno entra en contacto con las distintas asignaturas de 1° año y comienza a insertarse en el mundo informático. <br>
+        La Escuela Superior de Comercio cuenta para el uso de sus distintas unidades académicas con amplias aulas para el desarrollo de actividades específicas. Laboratorios de Informática. Videoteca. Sala multimedia. Biblioteca con acceso a Internet en forma gratuita durante todo el día. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+        Por qué elegir esta Carrera:
+      </button>
+    </h2>
+    <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+      Brindamos una sólida formación integral en el desarrollo de software, diseño de sitios web, manejo de bases de datos y sistemas administrativos contables, lo que permite insertarse en cualquier tipo de empresa. <br>
+      Preparamos profesionales que saben Interpretar el entorno económico de los negocios, utilizar herramientas informáticas aplicadas a la dinámica empresarial, analizar e interpretar aspectos organizativos y administrativos generales de las organizaciones, sus mecanismos y procesos. <br>
+      </div>
+    </div>
+  </div>
+
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+        Horario de clases:
+      </button>
+    </h2>
+    <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Lunes a Viernes de 18:30 a 22:40 hs</div>
+    </div>
+  </div>
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
+        Requisitos:
+      </button>
+    </h2>
+    <div id="flush-collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <ul class="list-unstyled">
+                <li>✓ Título Secundario</li>
+                <li>✓ Certificado de Salud (Oficial) </li>
+                <li>✓ Documento de Identidad </li>
+                <li>✓ 2 Fotos carnet 4 x 4</li>
+                <li>✓ Partida de Nacimiento</li>
+                <li>✓ Declaración Policial de Domicilio</li>
+              </ul>
+    </div>
+  </div>  
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSeven" aria-expanded="false" aria-controls="flush-collapseSeven">
+        ¿Cuáles son las asignaturas?:
+      </button>
+    </h2>
+    <div id="flush-collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+        <div class="accordion-body">
+
+          <!-- Botones (nav-pills) -->
+          <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-1-tab" data-bs-toggle="pill" data-bs-target="#pills-1" type="button" role="tab" aria-controls="pills-1" aria-selected="true">
+                1° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-2-tab" data-bs-toggle="pill" data-bs-target="#pills-2" type="button" role="tab" aria-controls="pills-2" aria-selected="false">
+                2° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-3-tab" data-bs-toggle="pill" data-bs-target="#pills-3" type="button" role="tab" aria-controls="pills-3" aria-selected="false">
+                3° Año
+              </button>
+            </li>
+          </ul>
+
+          <!-- Contenido de cada año -->
+          <div class="tab-content text-center" id="pills-tabContent">
+            <!-- Materias 1er año -->
+            <div class="tab-pane fade show active" id="pills-1" role="tabpanel" aria-labelledby="pills-1-tab">
+              <ul class="list-unstyled">
+                <li>Comunicación</li>
+                <li>Unidad de Definición Institucional I</li>
+                <li>Matemática</li>
+                <li>Inglés Técnico I</li>
+                <li>Arquitectura de Computadoras</li>
+                <li>Gestión de Software I</li>
+                <li>Psicosociología de las Organizaciones</li>
+                <li>Modelos de Negocios</li>
+                <li>Análisis de Sistemas Organizacionales</li>
+              </ul>
+            </div>
+
+            <!-- Materias 2do año -->
+            <div class="tab-pane fade" id="pills-2" role="tabpanel" aria-labelledby="pills-2-tab">
+              <ul class="list-unstyled">
+                <li>Problemáticas Socio Contemporáneas</li>
+                <li>Unidad de Definición Institucional II</li>
+                <li>Inglés Técnico II</li>
+                <li>Estadística</li>
+                <li>Innovación y Desarrollo Emprendedor</li>
+                <li>Gestión de Software II</li> 
+                <li>Desarrollo de Sistemas</li>
+                <li>Estrategias de Negocios</li>
+                <li>Práctica Profesionalizante I</li>
+              </ul>
+            </div>
+            <!-- Materias 3er año -->
+            <div class="tab-pane fade" id="pills-3" role="tabpanel" aria-labelledby="pills-3-tab">
+              <ul class="list-unstyled">
+                <li>Ética y Responsabilidad Social</li>
+                <li>Derecho e Legislación Laboral</li>
+                <li>Desarrollo de Sistemas Web</li>
+                <li>Seguridad de Sistemas</li>
+                <li>Bases de Datos</li>
+                <li>Redes y Comunicaciones</li>
+                <li>Sistemas de Información Organizacional</li>
+                <li>Práctica Profesionalizante II</li>
+              </ul>
+            </div>
           </div>
-          <!-- lo que contiene la tarjeta-->
-          <ul class="list-unstyled">
+          <!-- Fin contenido -->
+        </div>
+    </div>
+</div>
+</div>
+      </div>
+      
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- TARJETA 2 -->
+    <div class="col-12 col-md-6"> <!-- Igual que la primera columna -->
+      <div class="card text-black custom-card"
+           style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion\ Industrial.webp'); background-size: cover; background-position: center;">
+           <!-- Tarjeta con imagen de fondo distinta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo con flex column -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Header con icono y título -->
+
+            
+
+            <a class="fs-1 fw-bold text-black text-decoration-none"
+               data-bs-toggle="collapse" href="#collapseCard2" role="button"
+               aria-expanded="false" aria-controls="collapseCard2">
+               <!-- Botón que abre/cierra el collapse de la tarjeta 1 -->
+              GESTIÓN INDUSTRIAL
+            </a>
+          </div>
+
+          <div class="collapse mt-3" id="collapseCard2">
+            <!-- Contenido que aparece al hacer click -->
+
+            <div class="content-collapse"> <!-- Fondo blanco semitransparente -->
+              <ul class="list-unstyled">
             <li><i class="fa-solid fa-check"></i> ✓ Formación orientada a la industria y los procesos productivos.</li>
             <li><i class="fa-solid fa-check"></i> ✓ Pasantías en empresas locales y regionales.</li>
             <li><i class="fa-solid fa-check"></i> ✓ Docentes especializados en gestión industrial.</li>
@@ -173,10 +555,212 @@
             <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
           </ul>
           <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
-        </div>
+        
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gestion">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- Fin card-body -->
+      </div> <!-- Fin card -->
+    </div> <!-- Fin columna -->
+
+
+
+  <div class="modal" id="gestion" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- ACA EMPIEZA LA IMAGEN CON EL TEXTO -->
+<div class="container-fluid text-white text-center position-relative py-5 px-3 py-md-5 px-md-5" 
+     style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion\ Industrial.webp'); 
+            background-size: cover; 
+            background-position: center;">
+  
+  <!-- Overlay oscuro -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.5);">
+  </div>
+
+  <!-- Contenido -->
+  <div class="position-relative">
+    <h1 class="display-3 fw-bold">
+      GESTIÓN INDUSTRIAL
+    </h1>
+  </div>
+</div>
+
+
+<!-- ESTE ES EL INICIO DEL ACORDEÓN CON BOOTSTRAP-->
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Esta tecnicatura te capacita para:
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> 
+      ✓ Planificar, organizar, dirigir, ejecutar y controlar las operaciones relacionadas con la administración de los recursos humanos, las finanzas, la comercialización, la producción, las compras, las ventas, las cobranzas y los pagos, y la administración en general de la organización de las industrias, teniendo en cuenta las normas de higiene y seguridad en el trabajo, medioambientales en el marco de la gestión de la calidad. <br>
+       ✓ Gestionar los recursos necesarios para desarrollar las actividades de la organización y en la utilización de herramientas de gestión para la resolución de problemas concretos que se presenten en la industria. <br>
+       ✓ Obtener información interna y externa para elaborarla, analizarla e interpretarla para su utilización en la toma de decisiones, el control de gestión y el control patrimonial de la organización en la industria, y para la elaboración de información requerida por terceros. <br>
+       ✓ Interactuar con los diferentes roles ocupacionales y áreas organizacionales, generando un trabajo en equipo de carácter cooperativo, con capacidad para negociar, argumentar y articular propuestas, necesidades y expectativas. <br>
+       ✓ Generar propuestas innovadoras y/o emprendimientos productivos propios del ámbito de la gestión industrial. <br>
+        
       </div>
     </div>
-  
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Área ocupacional:
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       El Técnico de Nivel Superior en Gestión Industrial podrá desempeñarse en los ámbitos
+           estatales y privados, empresas y organizaciones de la sociedad civil; principalmente en la organización, dirección, control, ejecución,
+            supervisión dentro de los distintos estamentos de las industrias, como ser: recursos humanos, finanzas, comercialización, compras, ventas, tesorería, 
+            producción y de administración en general. 
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Que me ofrece la Escuela Superior de Comercio:
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        En lo Institucional, una sólida trayectoria con infraestructura dotada técnicamente con los requerimientos educativos de avanzada y respaldada por Recursos Humanos de probada competencia en su área específica profesional. <br>
+Curso de nivelación en donde el alumno entra en contacto con las distintas asignaturas de 1º año y comienza a insertarse en el mundo empresarial. A la vez este durante este curso, recibirán charlas por parte de industriales comentando sus experiencias y las necesidades sobre puestos de mandos medios que se necesitan cubrir. <br>
+Con Cámara de Industrias Metalúrgicas del Centro de la Provincia de Santa Fe trabajamos en forma conjunta recibiendo apoyo y asesoramiento constante en lo referido a avances y necesidades de la industria local. <br>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+        Horario de clases:
+      </button>
+    </h2>
+    <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+     Lunes a Viernes de 18:30 a 22:40 hs
+      </div>
+    </div>
+  </div>
+
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
+        Requisitos:
+      </button>
+    </h2>
+    <div id="flush-collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <ul class="list-unstyled">
+                <li>✓ Título Secundario</li>
+                <li>✓ Certificado de Salud (Oficial) </li>
+                <li>✓ Documento de Identidad </li>
+                <li>✓ 2 Fotos carnet 4 x 4</li>
+                <li>✓ Partida de Nacimiento</li>
+                <li>✓ Declaración Policial de Domicilio</li>
+              </ul>
+    </div>
+  </div>  
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSeven" aria-expanded="false" aria-controls="flush-collapseSeven">
+        ¿Cuáles son las asignaturas?:
+      </button>
+    </h2>
+    <div id="flush-collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+        <div class="accordion-body">
+
+          <!-- Botones (nav-pills) -->
+          <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-1-tab" data-bs-toggle="pill" data-bs-target="#pills-1" type="button" role="tab" aria-controls="pills-1" aria-selected="true">
+                1° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-2-tab" data-bs-toggle="pill" data-bs-target="#pills-2" type="button" role="tab" aria-controls="pills-2" aria-selected="false">
+                2° Año
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-3-tab" data-bs-toggle="pill" data-bs-target="#pills-3" type="button" role="tab" aria-controls="pills-3" aria-selected="false">
+                3° Año
+              </button>
+            </li>
+          </ul>
+
+          <!-- Contenido de cada año -->
+          <div class="tab-content text-center" id="pills-tabContent">
+            <!-- Materias 1er año -->
+            <div class="tab-pane fade show active" id="pills-1" role="tabpanel" aria-labelledby="pills-1-tab">
+              <ul class="list-unstyled">
+                <li>Comunicación</li>
+                <li>Unidad de Definición Institucional I</li>
+                <li>Economía</li>
+                <li>Matemática y Estadística</li>
+                <li>Contabilidad y Finanzas</li>
+                <li>Informática</li>
+                <li>Administración</li>
+                <li>Estrategia Empresarial</li>
+                <li>Planificación y Control de la Producción</li>
+                <li>Gestión del Talento Humano</li>
+                <li>Gestión de Costos</li>
+              </ul>
+            </div>
+
+            <!-- Materias 2do año -->
+            <div class="tab-pane fade" id="pills-2" role="tabpanel" aria-labelledby="pills-2-tab">
+              <ul class="list-unstyled">
+                 <li>Problemáticas Socio Contemporáneas</li>
+                <li>Unidad de Definición Institucional II</li>
+                <li>Innovación y Desarrollo Emprendedor</li>
+                <li>Gestión de la Calidad</li>
+                <li>Logística y Gestión de la Cadena de Abastecimiento</li>
+                <li>Gestión de Comercialización e Investigación Comercial</li>
+                <li>Inglés Técnico</li>
+                <li>Gestión Contable</li>
+                <li>Práctica Profesionalizante I</li>
+              </ul>
+            </div>
+            <!-- Materias 3er año -->
+            <div class="tab-pane fade" id="pills-3" role="tabpanel" aria-labelledby="pills-3-tab">
+              <ul class="list-unstyled">
+                <li>Gestión de la Seguridad, Salud Ocupacional y Medio Ambiente</li>
+                <li>Ética y Responsabilidad Social</li>
+                <li>Legislación Laboral</li>
+                <li>Gestión del Mantenimiento Industrial</li>
+                <li>Sistemas Informáticos Administrativos Contables (SIAC)</li>
+                <li>Gestión Financiera</li>
+                <li>Evaluación y Gestión de Proyectos de Inversión</li>
+                <li>Control de Gestión</li>
+                <li>Práctica Profesionalizante II</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Fin contenido -->
+        </div>
+    </div>
+</div>
+</div>
+      </div>
+      
+    </div>
+  </div>
+  </div>
+
+
   </div>
 </div>
 
@@ -286,6 +870,7 @@
 </section>
 
 
+
 <!-- Sección galeria de imagenes -->
 <h2 class="m-5 text-center">Galería de Fotos</h2>
 <!-- Miniaturas -->
@@ -348,6 +933,7 @@
     </div>
   </div>
 </div>
+
 
 <!--Aca se inserta el pie de página-->
 <div id="footer-container"></div>
