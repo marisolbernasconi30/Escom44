@@ -5,7 +5,7 @@ document.getElementById("menu-container").innerHTML = `
 
 <div data-bs-theme="light">
   <!-- BARRA SUPERIOR -->
-  <div class="small py-1">
+  <div class="py-1">
     <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
       <!-- Iconos -->
       <div class="d-flex align-items-center">
@@ -21,11 +21,6 @@ document.getElementById("menu-container").innerHTML = `
       <button type="button" class="btn mx-1 p-1 nav-link">Ingresantes</button>
 	    <button type="button" class="btn mx-1 p-1 nav-link disabled" data-bs-toggle="modal" data-bs-target="#multiFormModal">Preguntas frecuentes</button>
     </div>
-      <div class="d-flex align-items-center">
-        <a class="nav-link px-2" href="https://www.facebook.com/escom.galvez" target="_blank"><i class="bi bi-facebook" style="font-size:1rem; color:#1877F2;"></i></a>
-        <a class="nav-link px-2" href="https://www.instagram.com/escom44/" target="_blank"><i class="bi bi-instagram" style="font-size:1rem; color:#E4405F;"></i></a>
-        <a class="nav-link px-2" href="#"><i id="themeToggle" class="bi bi-moon-fill" role="button" style="font-size: 1rem; cursor: pointer;"></i></a>
-      </div>
   </div>
 </div>
 

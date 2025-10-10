@@ -37,12 +37,17 @@
 }
 
 /* RESPONSIVE BANNER */
+
 @media (max-width: 992px){
-  .banner-text{ font-size:3rem; }
+  .banner-text{ font-size:2rem; }
   .banner-btn{ font-size:1rem; padding: 0.5rem 0.5rem; }
 }
 @media (max-width: 768px){
-  .banner-text{ font-size: 2rem; }
+  .banner-text{ font-size: 1rem; }
+  .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
+}
+@media (max-width: 576px){
+  .banner-text{ font-size: 1rem; }
   .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
 }
 
