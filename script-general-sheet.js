@@ -1,7 +1,7 @@
 
 document.getElementById("menu-container").innerHTML = `
 
-<nav class="fixed-top bg-body border-bottom">
+<nav class="bg-body border-bottom">
 
 <div data-bs-theme="light">
   <!-- BARRA SUPERIOR -->
@@ -9,6 +9,7 @@ document.getElementById("menu-container").innerHTML = `
     <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
       <!-- Iconos -->
       <div class="d-flex align-items-center">
+      
       <i class="bi bi-envelope px-1"> escom44@cegnet.com.ar</i>
       <i class="bi bi-telephone px-1"> +54(03404)481266/481096</i>
       <a class="nav-link" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
@@ -17,8 +18,8 @@ document.getElementById("menu-container").innerHTML = `
         <div class="d-flex justify-item-center align-item-center">
     <!-- Accesos -->
       <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Contacto</button>
-      <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Ingresantes</button>
-	    <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Preguntas frecuentes</button>
+      <button type="button" class="btn mx-1 p-1 nav-link">Ingresantes</button>
+	    <button type="button" class="btn mx-1 p-1 nav-link disabled" data-bs-toggle="modal" data-bs-target="#multiFormModal">Preguntas frecuentes</button>
     </div>
       <div class="d-flex align-items-center">
         <a class="nav-link px-2" href="https://www.facebook.com/escom.galvez" target="_blank"><i class="bi bi-facebook" style="font-size:1rem; color:#1877F2;"></i></a>
@@ -27,6 +28,7 @@ document.getElementById("menu-container").innerHTML = `
       </div>
   </div>
 </div>
+
 
 <!-- BARRA PRINCIPAL -->
 <div class="navbar navbar-expand-md py-1 border-top">
@@ -85,12 +87,12 @@ document.getElementById("menu-container").innerHTML = `
     <div class="modal-content">
 
       <div class="modal-header">
-        <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="border rounded bg-secondary"> 
           <img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo Institución" width="70" class="me-2">
           <span class="d-none d-md-inline"><strong>Escuela Superior de Comercio Nº44</strong></span>
           <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis de sistemas.webp" alt="Logo Institución" width="50" class="me-0">
           <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp" alt="Logo Institución" width="50" class="me-2">
-        </a>
+        </div>
         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
       </div>
       
@@ -98,8 +100,6 @@ document.getElementById("menu-container").innerHTML = `
       <div class="modal-body">
         <!-- Nav tabs -->
 
-        <div><p>Desde la escom n°44 siempre estamos dispuestos a ayudarte, indicanos cual es tu duda y te responderemos a la brevedad</p></div>
-        
         <ul class="nav nav-tabs" id="formTabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="form1-tab" data-bs-toggle="tab" data-bs-target="#form1" type="button" role="tab">
