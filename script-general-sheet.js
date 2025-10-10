@@ -31,7 +31,7 @@ document.getElementById("menu-container").innerHTML = `
 
 
 <!-- BARRA PRINCIPAL -->
-<div class="navbar navbar-expand-md py-1 border-top">
+<div class="navbar navbar-expand-xl py-1 border-top">
   <div class="container-fluid">
 
     <!-- LOGO -->

@@ -15,7 +15,7 @@
    Contenedor principal
 ======================== -->
 
-  <div class="container border rounded">
+<div class="container-fluid border rounded">
 
 <!-- =======================
    Barra de navegación
@@ -25,7 +25,7 @@
 <!-- =======================
    Whatsapp boton flotante
 ======================== -->
-<div class="position-fixed bottom-0 end-0 mb-5 me-5" style="z-index: 2000;">
+<div class="position-fixed bottom-0 end-0 mb-3 me-3" style="z-index: 50;">
   <a href="https://wa.me/543404510901" target="_blank" 
      class="btn btn-success rounded-circle p-3 shadow-lg d-flex align-items-center justify-content-center"
      style="width:70px; height:70px; transition: transform 0.3s;">
@@ -36,28 +36,30 @@
 <!-- ==============================================
    Presentación de la pagina (contiene carousel)
 ================================================ -->
-<div class="rounded" style="background-color: #f95c2d;">
-  <div class="my-3 py-1 text-center">
-    <h1 class="banner-text text-white">
-      Formamos jóvenes con valores, compromiso y futuro
-    </h1>
+<div class="rounded position-relative" style="background-color: #f95c2d;">
+  <!-- Texto sobre caroucel -->
+  <div class="text-center m-2">
+      <h1 class="banner-text">
+        Formamos jóvenes con valores, compromiso y futuro
+      </h1>
+  </div>
+  <div class="container-fluid position-absolute top-50 start-50 translate-middle w-75" style="z-index: 20; top: 50px; left: 170px;">
+    <div class="row">
+    <div class="col-md-12 col-lg-6">
+      <h1 class="banner-text">
+        ¡Conoce nuestras tecnicaturas!
+        <a href="oferta_academica3.html" class="banner-btn">Clic aquí</a>
+      </h1>
+    </div>
+      <div class="col-md-12 col-lg-6 ">
+        <h1 class="banner-text">
+          <span style="color: #fe6734;">Les damos la bienvenida</span> a una institución que crece
+        </h1>
+      </div>
+    </div>
   </div>
   <!-- Caroucel -->
   <div id="carouselExampleCaptions" class="carousel slide position-relative rounded" data-bs-ride="carousel" data-bs-interval="3000">
-    <!-- Texto grande fijo sobre el carrucel -->
-    <div class="row position-absolute top-50 start-50 translate-middle w-75 mx-5 align-items-center justify-content-between" style="z-index: 10;">
-      <h1 class="col-6 banner-text">
-        ¡Conoce nuestras tecnicaturas!
-        <a href="oferta_academica3.html" class="banner-btn m-1" style="z-index: 1050;">Clic aquí</a>
-      </h1>
-      <h1 class="col-6 banner-text">
-        <span style="color: #fe6734;">Les damos la bienvenida</span> a una institución que crece
-      </h1>
-    </div>
-    <div class="row position-absolute bottom-0 text-white justify-content-center" style="z-index: 10;">
-      <!-- texto chico inferior sobre caroucel -->
-      
-    </div>
     <!-- Slides -->
     <div class="carousel-inner">
       <div class="carousel-item active">
@@ -85,8 +87,8 @@
 <!-- ===================
    Nuestras carreras
 ===================== -->
-<div class="rounded text-center py-3 my-1" style="background-color: #f95c2d;">
-  <h1 class="text-white banner-text">
+<div class="rounded text-center py-3 my-1">
+  <h1 class="banner-text" style="color: black;">
   Nuestras carreras:
   </h1>
   <!-- Estas serían las tarjetas de nivel secundario y la de nivel superior-->
@@ -118,110 +120,89 @@
    ¿Porque elegir nuestras carreras?
 =================================== -->
 <div class="position-relative rounded" style="border: 1px solid black;"> 
-  
-  <div class="text-center position-absolute top-0 end-0" style="z-index: 10;">
-     <a href="https://www.escom44.com.ar/superior/login/index.php" class="banner-btn m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Acceso intranet </a>
+  <div class="text-center position-absolute top-0 end-0 m-2" style="z-index: 10;">
+     <a href="https://www.escom44.com.ar/superior/login/index.php" class="banner-btn" 
+        target="_blank" rel="noopener noreferrer"> Acceso intranet 
+      </a>
   </div>
-
   <div class="container-fluid text-white text-center position-relative bottom-0 py-5 px-3 py-md-5 px-md-5" 
      style="background-image: url('Imagenes/frente_escuela.png'); 
             background-size: cover; 
             background-position: center;" id="ingresantes">
-  
-  <!-- Overlay oscuro sobre la imagen -->
-  <div class="position-absolute top-0 start-0 w-100 h-100" 
-       style="background-color: rgba(0,0,0,0.5);">
-  </div>
-
-  <!-- boton de intranet -->
-  <div class="position-relative">
+    <!-- Overlay oscuro sobre la imagen -->
+    <div class="position-absolute top-0 start-0 w-100 h-100" 
+      style="background-color: rgba(0,0,0,0.5);">
+    </div>
+    <!-- boton de intranet -->
+    <div class="position-relative">
       <h1 class="banner-text">¿Porque elegir nuestras tecnicaturas?</h1>
+    </div>
   </div>
-</div>
-<!-- Inicio tarjetas nivel superior -->
-<div class="container my-1">
-  <div class="row">
-
-<!-- Tarjeta gestión industrial -->
-    <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
-      <div class="card custom-card text-black h-100"
+  <!-- Inicio tarjetas nivel superior -->
+  <div class="container my-1">
+    <div class="row">
+    <!-- Tarjeta gestión industrial -->
+      <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+        <div class="card custom-card text-black h-100"
            style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis\ de\ sistemas.webp'); background-size: cover; background-position: center;">
            <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
-
-        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
-
-          <div class="card-header-center text-center my-auto">
+          <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+            <div class="card-header-center text-center my-auto">
             <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
-
-
-            <a class="fs-1 fw-bold text-black text-decoration-none "
-               data-bs-toggle="collapse" href="#collapseCard1" role="button"
-               aria-expanded="false" aria-controls="collapseCard1">
-               <!-- El título funciona como botón que abre/cierra el collapse -->
-              ANALISIS FUNCIONAL DE SISTEMAS
-            </a>
-          </div>
-          <!-- lo que contiene la tarjeta-->
-          <ul class="list-unstyled">
-            <li><i class="fa-solid fa-check"></i> ✓ Alta demanda laboral en el sector tecnológico.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Prácticas profesionales en entornos reales de sistemas.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Docentes capacitados en programación y redes.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Laboratorios de computación totalmente equipados.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
-          </ul>
-          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
-        
-              <div class="text-center"> <!-- Botón centrado -->
-                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#analisis">MÁS INFORMACIÓN</a>
-              </div>
+              <a class="fs-1 fw-bold text-black text-decoration-none "
+                data-bs-toggle="collapse" href="#collapseCard1" role="button"
+                aria-expanded="false" aria-controls="collapseCard1">
+                <!-- El título funciona como botón que abre/cierra el collapse -->
+                  ANALISIS FUNCIONAL DE SISTEMAS
+              </a>
             </div>
-      </div>
-          
-
-    </div> <!-- Fin card-body -->
-
-    <!-- Tarjeta analisis funcional de sistemas -->
-    <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
-      <div class="card custom-card text-black h-100"
-           style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp'); background-size: cover; background-position: center;">
-           <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
-
-        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
-
-          <div class="card-header-center text-center my-auto">
-            <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
-
-
-            <a class="fs-1 fw-bold text-black text-decoration-none "
-               data-bs-toggle="collapse" href="#collapseCard1" role="button"
-               aria-expanded="false" aria-controls="collapseCard1">
-               <!-- El título funciona como botón que abre/cierra el collapse -->
-              GESTIÓN INDUSTRIAL
-            </a>
-          </div>
-          <!-- lo que contiene la tarjeta-->
-          <ul class="list-unstyled">
-            <li><i class="fa-solid fa-check"></i> ✓ Formación orientada a la industria y los procesos productivos.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Pasantías en empresas locales y regionales.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Docentes especializados en gestión industrial.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Infraestructura con biblioteca y aulas equipadas.</li>
-            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
-          </ul>
-          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
-        
+            <!-- lo que contiene la tarjeta-->
+            <ul class="list-unstyled">
+              <li><i class="fa-solid fa-check"></i> ✓ Alta demanda laboral en el sector tecnológico.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Prácticas profesionales en entornos reales de sistemas.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Docentes capacitados en programación y redes.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Laboratorios de computación totalmente equipados.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+            </ul>
+            <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
               <div class="text-center"> <!-- Botón centrado -->
-                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gestion">MÁS INFORMACIÓN</a>
+                <a href="#" class="banner-btn" data-bs-toggle="modal" data-bs-target="#analisis">Mas información</a>
               </div>
+          </div>
+        </div>
+      </div> <!-- Fin card-body -->
+      <!-- Tarjeta analisis funcional de sistemas -->
+      <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+        <div class="card custom-card text-black h-100"
+          style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp'); background-size: cover; background-position: center;">
+            <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
+          <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+            <div class="card-header-center text-center my-auto">
+              <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
+              <a class="fs-1 fw-bold text-black text-decoration-none "
+                data-bs-toggle="collapse" href="#collapseCard1" role="button"
+                aria-expanded="false" aria-controls="collapseCard1">
+                <!-- El título funciona como botón que abre/cierra el collapse -->
+                GESTIÓN INDUSTRIAL
+              </a>
             </div>
-      </div>
-          
-
-    </div> <!-- Fin card-body -->
-
-
-  </div> <!-- Fin card -->
-</div> <!-- Fin columna -->
-
+            <!-- lo que contiene la tarjeta-->
+            <ul class="list-unstyled">
+              <li><i class="fa-solid fa-check"></i> ✓ Formación orientada a la industria y los procesos productivos.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Pasantías en empresas locales y regionales.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Docentes especializados en gestión industrial.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Infraestructura con biblioteca y aulas equipadas.</li>
+              <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+            </ul>
+            <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
+            <div class="text-center"> <!-- Botón centrado -->
+              <a href="#" class="banner-btn" data-bs-toggle="modal" data-bs-target="#gestion">Mas información</a>
+            </div>
+          </div>
+        </div>
+      </div> <!-- Fin card-body -->
+    </div> <!-- Fin card -->
+  </div> <!-- Fin columna -->
 </div>
 
 
@@ -229,29 +210,6 @@
    Galeria de imagenes
 ======================-->
   
-<style>
-/* Altura fija solo para los carruseles custom */
-.custom-carousel .carousel-item img {
-  height: 350px;
-  object-fit: cover;
-}
-
-/* Título de la card */
-.card-title-top {
-  text-align: center;
-  font-weight: bold;
-  padding: 8px 0 4px 0;
-}
-
-/* Descripción de la card */
-.card-desc {
-  text-align: center;
-  font-size: 0.9rem;
-  color: #555;
-  padding-bottom: 8px;
-}
-</style>
-
 <div class="container-fluid rounded my-1" style="border: 1px solid black;">
   <div class="row">
     <h2 class="my-3 text-center" id="galeria">Galería de Fotos</h2>
@@ -259,7 +217,7 @@
 <div class="row g-4">
   <!-- Sección galeria de imagenes -->
 <!-- Carrusel 1 -->
-  <div class="col-4">
+  <div class="col-md-12 col-lg-4">
     <div class="card">
       <div id="carousel1" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="3000">
         <div class="carousel-inner">
@@ -288,7 +246,7 @@
   </div>
 
   <!-- Carrusel 2 -->
-  <div class="col-4">
+  <div class="col-md-12 col-lg-4">
     <div class="card">
       <div id="carousel2" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="4000">
         <div class="carousel-inner">
@@ -317,7 +275,7 @@
   </div>
 
  <!-- carrucel 3 -->
-      <div class="col-4">
+      <div class="col-md-12 col-lg-4">
     <div class="card">
       <div id="carousel2" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="4000">
         <div class="carousel-inner">
@@ -349,7 +307,7 @@
 <div class="row g-4" id="galeria">
 
   <!-- Carrusel 4 -->
-  <div class="col-4">
+  <div class="col-md-12 col-lg-4">
     <div class="card">
       <div id="carousel1" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="3000">
         <div class="carousel-inner">
@@ -378,7 +336,7 @@
   </div>
 
   <!-- Carrusel 5 -->
-  <div class="col-4">
+  <div class="col-md-12 col-lg-4">
     <div class="card">
       <div id="carousel2" class="carousel slide custom-carousel" data-bs-ride="carousel" data-bs-interval="4000">
         <div class="carousel-inner">
