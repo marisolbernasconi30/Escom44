@@ -19,8 +19,8 @@
 .banner-btn {
   background-color: #1a73a7;
   color:white;
-  padding: 0.5rem 0.5rem;
-  font-size: 1rem;
+  padding: 1rem 1rem;
+  font-size: 2rem;
   border-radius: 100px;
   border: none;
   text-decoration:none;
@@ -43,11 +43,11 @@
   .banner-btn{ font-size:1rem; padding: 0.5rem 0.5rem; }
 }
 @media (max-width: 768px){
-  .banner-text{ font-size: 1rem; }
+  .banner-text{ font-size: 1.75rem; }
   .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
 }
 @media (max-width: 576px){
-  .banner-text{ font-size: 1rem; }
+  .banner-text{ font-size: 1.5rem; }
   .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
 }
 

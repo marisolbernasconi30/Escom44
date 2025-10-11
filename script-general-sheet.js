@@ -18,7 +18,7 @@ document.getElementById("menu-container").innerHTML = `
         <div class="d-flex justify-item-center align-item-center">
     <!-- Accesos -->
       <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Contacto</button>
-      <button type="button" class="btn mx-1 p-1 nav-link">Ingresantes</button>
+      <a type="button" class="btn mx-1 p-1 nav-link" href="#ingresantes">Ingresantes</a>
 	    <button type="button" class="btn mx-1 p-1 nav-link disabled" data-bs-toggle="modal" data-bs-target="#multiFormModal">Preguntas frecuentes</button>
     </div>
   </div>
