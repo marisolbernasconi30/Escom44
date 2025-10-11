@@ -5,16 +5,16 @@ document.getElementById("menu-container").innerHTML = `
 
 <div data-bs-theme="light">
   <!-- BARRA SUPERIOR -->
-  <div class="py-1">
+  <div class="small py-1">
     <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
-      <!-- Iconos -->
-      <div class="d-flex align-items-center">
-      
-      <i class="bi bi-envelope px-1"> escom44@cegnet.com.ar</i>
-      <i class="bi bi-telephone px-1"> +54(03404)481266/481096</i>
-      <a class="nav-link" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
-        <i class="bi bi-geo-alt-fill px-1"> Sarmiento 755- Gálvez, Santa Fe</i></a>
-      </div>
+      <!-- Datos de contacto -->
+  <div class="d-flex align-items-center flex-wrap">
+    <i class="bi bi-envelope px-2"> escom44@cegnet.com.ar</i>
+    <i class="bi bi-telephone px-2"> +54(03404)481266/481096</i>
+    <a class="nav-link px-2" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
+      <i class="bi bi-geo-alt-fill"> Sarmiento 755 - Gálvez, Santa Fe</i>
+    </a>
+  </div>
         <div class="d-flex justify-item-center align-item-center">
     <!-- Accesos -->
       <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Contacto</button>
