@@ -102,7 +102,7 @@
 <!-- ===================
    Nuestras carreras
 ===================== -->
-<div class="rounded text-center py-3 my-1">
+<div class="rounded text-center py-3 my-1" style="border: 1px solid black;">
   <h1 class="banner-text" style="color: black;">
   Nuestras carreras:
   </h1>
@@ -134,59 +134,112 @@
 <!-- =================================
    ¿Porque elegir nuestras carreras?
 =================================== -->
-<div class="container rounded my-5" style="border: 1px solid black;" id="ingresantes">
-
-  <!-- Row 1: Título -->
-  <div class="row m-3">
-    <div class="col text-center">
-      <h1 class="banner-text text-black">¿Por qué elegir nuestras tecnicaturas?</h1>
-    </div>
+<div class="position-relative rounded" style="border: 1px solid black;"> 
+  
+  <div class="text-center position-absolute top-0 end-0" style="z-index: 10;">
+     <a href="https://www.escom44.com.ar/superior/login/index.php" class="btn btn-primary m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Acceso intranet </a>
   </div>
 
-  <!-- Row 2: Imágenes con contenido -->
-  <div class="row g-4">
-    
-    <!-- Columna 1 -->
-    <div class="col-12 col-md-6 position-relative">
-      <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis de sistemas.webp"
-           alt="Análisis funcional de sistemas"
-           class="img-fluid w-100" style="object-fit: cover; height: 100%;">
-      <div class="position-absolute top-50 start-50 translate-middle text-white">
-        <h3 class="fs-3 text-black">Analisis funcional de sistemas</h3>
-        <ul class="list-unstyled text-start fs-5 text-black">
-          <li>✓ Alta demanda laboral en el sector tecnológico.</li>
-          <li>✓ Prácticas profesionales en entornos reales de sistemas.</li>
-          <li>✓ Docentes capacitados en programación y redes.</li>
-          <li>✓ Laboratorios de computación totalmente equipados.</li>
-          <li>✓ Título oficial con validez nacional.</li>
-          <li>✓ Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito.</li>
-        </ul>
-        <a href="#" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#analisis">Más información</a>
+  <div class="container-fluid text-white text-center position-relative bottom-0 py-5 px-3 py-md-5 px-md-5" 
+     style="background-image: url('Imagenes/frente_escuela.png'); 
+            background-size: cover; 
+            background-position: center;" id="ingresantes">
+  
+  <!-- Overlay oscuro sobre la imagen -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.5);">
+  </div>
+
+  <!-- boton de intranet -->
+  <div class="position-relative">
+      <h1 class="banner-text">¿Porque elegir nuestras tecnicaturas?</h1>
+  </div>
+</div>
+<!-- Inicio tarjetas nivel superior -->
+<div class="container my-1">
+  <div class="row">
+
+<!-- Tarjeta gestión industrial -->
+    <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+      <div class="card custom-card text-black h-100"
+           style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis\ de\ sistemas.webp'); background-size: cover; background-position: center;">
+           <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
+
+
+            <a class="fs-1 fw-bold text-black text-decoration-none "
+               data-bs-toggle="collapse" href="#collapseCard1" role="button"
+               aria-expanded="false" aria-controls="collapseCard1">
+               <!-- El título funciona como botón que abre/cierra el collapse -->
+              ANALISIS FUNCIONAL DE SISTEMAS
+            </a>
+          </div>
+          <!-- lo que contiene la tarjeta-->
+          <ul class="list-unstyled">
+            <li><i class="fa-solid fa-check"></i> ✓ Alta demanda laboral en el sector tecnológico.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Prácticas profesionales en entornos reales de sistemas.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Docentes capacitados en programación y redes.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Laboratorios de computación totalmente equipados.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+          </ul>
+          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
+        
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#analisis">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
       </div>
-    </div>
+          
 
-    <!-- Columna 2 -->
-    <div class="col-12 col-md-6 position-relative">
-      <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp"
-           alt="Gestión industrial"
-           class="img-fluid w-100" style="object-fit: cover; height: 100%;">
-      <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-3">
-        <h3 class="fs-3 text-black">Gestión industrial</h3>
-        <ul class="list-unstyled text-start fs-5 text-black">
-          <li>✓ Formación orientada a la industria y los procesos productivos.</li>
-          <li>✓ Pasantías en empresas locales y regionales.</li>
-          <li>✓ Docentes especializados en gestión industrial.</li>
-          <li>✓ Infraestructura con biblioteca y aulas equipadas.</li>
-          <li>✓ Título oficial con validez nacional.</li>
-        </ul>
-        <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
-        <a href="#" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#gestion">Más información</a>
+    </div> <!-- Fin card-body -->
+
+    <!-- Tarjeta analisis funcional de sistemas -->
+    <div class="col-12 col-md-6 mx-auto"> <!-- Columna: ocupa todo en móvil, 6/12 en desktop -->
+      <div class="card custom-card text-black h-100"
+           style="background-image: url('Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp'); background-size: cover; background-position: center;">
+           <!-- Tarjeta con texto blanco y fondo-imagen cubriendo toda la tarjeta -->
+
+        <div class="card-body d-flex flex-column"> <!-- Cuerpo de la tarjeta como flexbox vertical -->
+
+          <div class="card-header-center text-center my-auto">
+            <!-- Bloque del header (icono + título), centrado vertical y horizontal -->
+
+
+            <a class="fs-1 fw-bold text-black text-decoration-none "
+               data-bs-toggle="collapse" href="#collapseCard1" role="button"
+               aria-expanded="false" aria-controls="collapseCard1">
+               <!-- El título funciona como botón que abre/cierra el collapse -->
+              GESTIÓN INDUSTRIAL
+            </a>
+          </div>
+          <!-- lo que contiene la tarjeta-->
+          <ul class="list-unstyled">
+            <li><i class="fa-solid fa-check"></i> ✓ Formación orientada a la industria y los procesos productivos.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Pasantías en empresas locales y regionales.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Docentes especializados en gestión industrial.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Infraestructura con biblioteca y aulas equipadas.</li>
+            <li><i class="fa-solid fa-check"></i> ✓ Título oficial con validez nacional.</li>
+          </ul>
+          <p>Duración: 3 años | Pasantías: desde 2º año | Costo: Gratuito</p>
+        
+              <div class="text-center"> <!-- Botón centrado -->
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gestion">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
       </div>
-    </div>
+          
 
-  </div> <!-- Fin row imágenes -->
+    </div> <!-- Fin card-body -->
 
-</div> <!-- Fin contenedor -->
+
+  </div> <!-- Fin card -->
+</div> <!-- Fin columna -->
+
+</div>
 
 
 
