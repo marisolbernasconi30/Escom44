@@ -1,35 +1,46 @@
 <!DOCTYPE html>
+
 <html lang="es">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Escom44</title>
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
   <style>
+
+    body {
+       font-family: 'Lato', sans-serif;
+    }
     .hero {
       position: relative;
-      height: 320px;
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       overflow: hidden;
     }
-
     .hero img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       filter: brightness(0.6);
-      display: block;
     }
-
-    .hero .hero-title {
+    .hero h1 {
       position: absolute;
-      left: 1.5rem;
-      bottom: 1.2rem;
-      color: #fff;
-      z-index: 2;
-      margin: 0;
-      font-size: 2rem;
+      color: #ffffff;
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
     }
-
     .tab-content {
       background: #fff;
       width: 100%;
@@ -37,163 +48,367 @@
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
       margin-bottom: 2rem;
     }
-
     #historia h4 {
+      margin-top: 1.5rem;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+    .historia-img {
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
       margin-bottom: 1rem;
     }
 
-    .historia-img {
-      max-width: 100%;
-      border-radius: 6px;
-    }
   </style>
+
 </head>
+
 <body>
 
-  <!-- Navbar / menú (contenedor vacío para que lo puedas rellenar dinámicamente) -->
+
+
+  <!-- Navbar dinámica -->
   <div id="menu-container"></div>
 
-  <!-- Pestañas de navegación -->
-  <div class="container py-3">
+  <!-- Hero dinámico -->
+
+  <div class="hero">
+    <img id="hero-img" src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 1 - 1200x765.webp" alt="Sección">
+    <h1 id="hero-title">Nuestra Historia</h1>
+  </div>
+
+
+
+  <!-- Tabs -->
+
+  <div class="container mt-4">
+
     <ul class="nav nav-tabs" id="myTab" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="tab-historia" data-bs-toggle="tab" data-bs-target="#historia" type="button" role="tab" aria-controls="historia" aria-selected="true">Historia</button>
+
+      <li class="nav-item">
+        <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
       </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="tab-mision" data-bs-toggle="tab" data-bs-target="#mision" type="button" role="tab" aria-controls="mision" aria-selected="false">Misión</button>
+
+      <li class="nav-item">
+        <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
       </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="tab-objetivos" data-bs-toggle="tab" data-bs-target="#objetivos" type="button" role="tab" aria-controls="objetivos" aria-selected="false">Objetivos</button>
+
+      <li class="nav-item">
+        <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
       </li>
     </ul>
-  </div>
 
-  <!-- Hero dinámico -->
-  <div class="hero">
-    <!-- Ajusta la ruta de la imagen según tu servidor / proyecto -->
-    <img id="hero-img" src="/Imagenes/escu.png" alt="Sección">
-    <h1 id="hero-title" class="hero-title">Nuestra Historia</h1>
-  </div>
 
-  <div class="container my-5">
-    <div class="tab-content">
+    <!-- Contenido -->
+
+    <div class="tab-content" id="myTabContent">
+
 
       <!-- Historia -->
-      <div class="tab-pane fade show active" id="historia" role="tabpanel" aria-labelledby="tab-historia">
+
+      <div class="tab-pane fade show active" id="historia" role="tabpanel">
+
         <div class="row align-items-start mt-4">
+
           <div class="col-md-7">
+
             <h2 class="fw-bold text-danger mb-4">Historia</h2>
 
             <h4>1943</h4>
-            <p>
-              Comienza el 1er Año en la Escuela de Artes y Oficios de la Nación bajo la dirección del Sr. Ignacio Sancho siendo Secretario Justo A. Diana. Por la cantidad de inscriptos debió tomarse examen y se seleccionaron los 40 mejores.
-            </p>
+
+            <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
+
+              Por la cantidad de inscriptos debio tomarse examen y se seleccionaron los 40 mejores.</p>
 
             <h4>1945</h4>
-            <p>
-              Fue separada de la Escuela de Artes y Oficios (hoy E.N.E.T Nº1). El 24/12 toma posesión del cargo la directora de la Escuela Nacional de Comercio, la Sra. Nelly Tascheret de Riveros.
-            </p>
 
-            <h4>1946</h4>
-            <p>...</p>
-
-            <h4>1960</h4>
-            <p>...</p>
+            <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
           </div>
 
           <div class="col-md-5">
-            <img src="/Imagenes/1a20f737-b991-4922-bb8e-2e8177f926b4.jpg" class="img-fluid historia-img" alt="Foto antigua">
+            <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 768X432.webp" id="Foto escuesla" width=450px" height="350"  style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
           </div>
         </div>
-      </div>
+
+
+        <h4>1946</h4>
+
+        <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
+
+        Asesora: Sra. Nelly T. Q. de Riveros<br>
+
+        Presidente: Sr. Osvaldo Lotto<br>
+
+        Vice-Presidente: Sr. Félix Mainetti<br>
+
+        Secretario: Sr. Miguel Zapata<br>
+
+        Pro-Secretario: Hermógenes Acuña<br>
+        Tesorero: Sr. Antonio Trudo<br>
+        Pro-Tesorero: Sr. Nicolás Sierra<br>
+        Vocales: Sra. Albina S. de Píccoli, Sr. Francisco Baudrino, Sr. Salomón F. Rad, Sra. Elisa C. de Mezzadra, Sr. Viviano Carrizo.<br>
+        Vocales Suplentes: Srta. Ana María Rambaldo, Sr. Humberto Rigalli, Sra. María T. de De María, Sr. Remigio Arlfo, Sra. Julia R. de Righi.<br>
+        Revisadores de Cuenta: Carmen Riera y Argentina Godoy.</p>
+
+        <h4>1947</h4>
+        <p>14/4<br> Por falta de salones en la Escuela Técnica de Oficios de la Nación pasan a funcionar 1º, 2º, 3º año por la mañana y 4º y 5º año por la tarde.</p>
+        <p>25/5<br> Previa autorización del Ministerio se procedió a bendecir la bandera donada por dicha repartición...</p>
+
+        <h4>1953</h4>
+
+        <p>Comienza a funcionar la escuela en el edificio de la calle Lisandro de la Torre, propiedad de la Sra. Ángela María Molinari</p>
+
+        <h4>1960</h4>
+
+        <p>24/3<br> Se hace cargo de la dirección la profesora Sra. Angélica Biagioni de Baetti hasta el 31/12/85.
+
+          Bajo la dirección de la Sra. Carmen Riera de Dálaglio y la colaboración de la directora Sra. Angélica B. de Baetti se crea el 1º Coro Polifónico de la escuela que funciona hasta 1963.</p>
+          <br>
+          <table style="border-collapse: collapse;">
+            <tr>
+              <td style="padding-right: 30px;">
+                <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 768X432.webp" 
+                     id="Foto escuela" 
+                     width="450" 
+                     height="350" 
+                     alt="Foto de la escuela"
+                     style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
+              </td>
+
+              <td style="vertical-align: top;">
+
+                <h4>1964</h4>
+                <p>Julio: La Sociedad cooperadora adquiere el inmueble ubicado en la calle Sarmiento 755.</p>
+
+                <h4>1966</h4>
+                <p>Se inauguró el nuevo edificio con la ayuda del Batallón de Ingenieros de Construcción 121 de Santo Tomé.</p>
+                <h4>1972</h4>
+                <p>La directora del establecimiento, Sra. Angélica B. de Baetti, reorganiza el Coro Polifónico.</p>
+                <h4>1975</h4>
+                <p>Comienza el 1º curso de Peritos Mercantiles Nocturno.</p>
+              </td>
+            </tr>
+          </table>
+          <h4>1978</h4>
+
+          <p>Primera Promocion de Peritos Mercantiles.</p>
+
+          <h4>1984</h4>
+          <p>Profesorado de Ciencias Jurídicas y Contables.</p>
+
+          <h4>1989</h4>
+
+          <p>Analista de Sistemas Administrativos.</p>
+          <h4>1993</h4>
+          <section style="max-width: 900px; margin: auto; font-family: 'Lato', sans-serif; line-height: 1.6;">
+
+            <h2 style="text-align: center; color: #2e3770; margin-bottom: 20px;">El primero de Julio se celebro el <br>
+              50º Aniversario de la Escuela Nacional Superior de Comercio de Gálvez (S.T.)
+            </h2>
+            <p>
+              La escuela celebró su <strong>50º Aniversario</strong> con una jornada repleta de emociones, recuerdos y reconocimientos a su comunidad educativa.
+            </p>
+            <hr style="margin: 20px 0;">
+            <h4 style="color: #2e3770;">Inicio de los festejos</h4>
+            <p>
+              <strong>9:00 hs:</strong> El día comenzó con un <em>abrazo simbólico</em> que partió desde la Plaza Pública y culminó en la manzana que rodea el establecimiento. 
+              Participaron alumnos, exalumnos, docentes, exdocentes, cooperadores y vecinos que se sumaron con entusiasmo al evento.
+            </p>
+      
+            <h4 style="color: #2e3770;">Acto de apertura</h4>
+            <p>
+              <strong>10:00 hs:</strong> Se realizó el acto central en la escuela, con la presencia de autoridades, abanderados y escoltas de las instituciones locales.
+            </p>
+
+            <p>
+              El izamiento de la bandera estuvo a cargo de las exdirectivas <strong>Angélica B. de Baetti</strong> y <strong>María Rosa Rad</strong>, 
+              el comisario de policía y las exalumnas de la primera promoción, <strong>Nelly C. de Mares</strong> y <strong>Eva Taberna</strong>.
+            </p>
+
+            <p>
+              Los discursos fueron pronunciados por la exalumna y actual Rectora <strong>Alicia Vuelta de Telesco</strong> 
+              y por la exalumna, exdocente, exdirectiva y actual Supervisora Zonal <strong>Noemí A. Rodríguez</strong>.
+            </p>
+
+            <p>
+
+              La <em>celebración en acción de gracias</em> fue oficiada por el Padre <strong>Edgar Estoffel</strong>, también exalumno de la institución.
+
+            </p>
+
+            <h4 style="color: #2e3770;">Reconocimientos y homenajes</h4>
+
+            <p>
+              Se descubrió una <strong>placa conmemorativa</strong> de la 1º promoción de Peritos Mercantiles Nocturnos, 
+              a cargo de la exvicedirectora <strong>Leonor M. de Mosso</strong>, la actual vicedirectora <strong>Melva J. de Bevilacqua</strong>, 
+              el exalumno y actual Intendente Municipal, y otros exalumnos de esa promoción.
+            </p>
+            <h4 style="color: #2e3770;">Homenaje en el cementerio local</h4>
+            <p>
+              <strong>11:00 hs:</strong> En el cementerio se colocó una placa en memoria de los alumnos y personal fallecido. 
+              El homenaje estuvo a cargo de la vicerrectora <strong>Elsa S. de Barolín</strong> y los exalumnos 
+              <strong>Orlando Mezzadra</strong> y <strong>Jorge Detarsio</strong>.
+            </p>
+            <p>
+              Se colocó una palma con la participación de la exdocente <strong>Mabel D. de Olivella</strong>, 
+              la exdelegada administrativa <strong>Nilda García Lovato</strong> y el Intendente Municipal <strong>Ricardo Álvarez</strong>.
+            </p>
+            <p>
+              Las palabras finales fueron pronunciadas por la exdocente <strong>Nelly de Audero</strong>.
+            </p>
+            <h4 style="color: #2e3770;">Actividad cultural</h4>
+            <p>
+              <strong>21:00 hs:</strong> En el <em>Teatro Marconi</em> se desarrolló una velada cultural con la participación 
+              del <strong>Coro Polifónico Municipal</strong> de la ciudad y el <strong>Coro de Campanas</strong> de la Universidad Adventista del Plata.
+            </p>
+
+          </section>
+
+          <br><br><br><br>
+
+          <section style="max-width: 900px; margin: auto; font-family: 'Lato', sans-serif; line-height: 1.6;">
+
+
+            <h2 style="text-align: center; color: #2e3770; margin-bottom: 20px;">
+              Acto Central del 15 de Agosto
+            </h2>
+
+            <p>
+              <strong>15/8 - 10:00 hs:</strong> Se efectuó el <strong>acto central</strong> en el local de la escuela, con gran concurrencia de la comunidad educativa y exalumnos.
+            </p>
+            <hr style="margin: 20px 0; border: 1px solid #2e3770; width: 60%;">
+            <h4 style="color: #2e3770;">Izamiento de la bandera</h4>
+            <p>
+              El izamiento estuvo a cargo de la primera Directora desde el inicio de la trayectoria independiente de la institución, 
+              <strong>Sra. Nelly Tascheret Quiroga de Riveros</strong>, junto al exalumno y Diputado Nacional 
+              <strong>Sr. Oscar S. Lamberto</strong>, el Intendente Municipal <strong>Sr. Ricardo A. Álvarez</strong> 
+              y los exdocentes <strong>Sra. Mabel D. de Olivella</strong> y <strong>Dr. Juan T. Noste</strong>.
+            </p>
+            <h4 style="color: #2e3770;">Discursos y reconocimientos</h4>
+            <p>
+              Las palabras de bienvenida estuvieron a cargo de la <strong>Sra. Rectora</strong>. 
+              Los discursos fueron pronunciados por la <strong>Prof. María Rosa Rad</strong> (exdirectiva y docente), 
+              la <strong>Sra. María Rosa San Martino</strong> (ex presidenta de la Asociación Cooperadora) 
+              y el exalumno <strong>Sr. Rodolfo Qüesta</strong>.
+            </p>
+
+            <p>
+              Durante el acto, se entregaron <strong>medallas de reconocimiento</strong> a quienes dedicaron gran parte de su vida a la institución:
+            </p>
+        
+            <ul style="margin-left: 30px;">
+              <li><strong>Sra. A. de Baetti</strong>, por más de 25 años de labor directiva.</li>
+              <li><strong>Sr. Luis Rampone</strong>, en representación de los primeros cooperadores.</li>
+              <li><strong>Personal jubilado con 25 años de antigüedad:</strong> María Rosa Rad, Leonor M. de Mosso, Ismene R. de Riera, 
+                Osvaldo Carrera, Edgard Balaudo, Nelly Corrá de Mares, Nora M. de Narváez, Haydee Scaglia, 
+                Nidia Ledesma de García Lovato y Susana de Manassero.</li>
+              <li><strong>Personal activo con 25 años de trayectoria docente:</strong> Alicia V. de Telesco, Isabel P. de Prus, 
+                Ana María G. de Vuelta, Edda Collino, Raúl Racca, Dora Dentis de Sansón y Oscar Rucci.</li>
+            </ul>
+            <p>
+              También fue homenajeada la profesora <strong>Noemí Rodríguez</strong>, quien, habiéndose iniciado como alumna, 
+              transitó todas las etapas de la carrera docente: profesora, vicedirectora, rectora y supervisora zonal.
+            </p>
+            <h4 style="color: #2e3770;">Momentos destacados</h4>
+            <p>
+              Todo el acto estuvo acompañado por la <strong>Banda Natan Fornassari</strong>.
+            </p>
+            <p>
+              Se descubrieron <strong>placas recordatorias</strong> de las promociones 1947 y 1951, y el Diputado Provincial 
+              <strong>Jorge Delbianco</strong> hizo entrega de una <strong>Bandera de Ceremonia</strong>.
+            </p>
+            <p>
+              El exalumno <strong>Marcelo Domingo</strong> interpretó una canción especialmente compuesta para la escuela.
+            </p>
+            <p>
+              Al finalizar el acto, los presentes fueron invitados a recorrer las instalaciones y visitar el 
+              <strong>“Museo del Recuerdo”</strong> con fotografías de las distintas promociones.
+
+            </p>
+
+            <h4 style="color: #2e3770;">Fiesta del reencuentro</h4>
+
+            <p>
+              <strong>13:00 hs:</strong> Se realizó la <strong>fiesta del reencuentro</strong> en el Club Deportivo Jorge Newbery, 
+              con almuerzo servido por la empresa <strong>Poet S.A.</strong>. 
+              Participaron aproximadamente <strong>1.300 personas</strong> entre exalumnos, docentes y familias.
+            </p>
+          </section>
+
+          <h4>1999</h4>
+          <p>1/7</p>
+        </div>
 
       <!-- Misión -->
-      <div class="tab-pane fade" id="mision" role="tabpanel" aria-labelledby="tab-mision">
+
+      <div class="tab-pane fade" id="mision" role="tabpanel">
         <h2 class="fw-bold text-primary mb-4">Misión</h2>
-        <p>
-          En la educación actual tratamos de mirar al futuro en el presente, sin diseñar el pasado, pero definiendo en cada día ese futuro. Revalorizamos los procesos formativos que, más allá de la educación intelectual y técnico-profesional, atienden a todas las dimensiones de la persona.
-        </p>
-        <p>Tratamos de que nuestra escuela:</p>
+        <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
+          Tratamos de que nuestra escuela: </p>
         <ul>
-          <li>Sea el ámbito donde la inteligencia dé poder a la verdad, a través del aprendizaje.</li>
-          <li>
-            Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice con la solidaridad, la ayuda al otro y el espíritu de servicio; donde básicamente el respeto a la persona humana favorezca la convivencia escolar y la comunicación entre profesores y alumnos.
-          </li>
+          <li>Sea el ámbito donde la inteligencia le de poder a a la verdad, a través del aprendizaje</li>
+          <li>Sea el recinto donde el espíritu de laboriosidad, de autoexigencia y de esfuerzo se armonice serenamente con la solidaridad, la ayuda al otro y el espíritu de servicio donde básicamente el respeto a la persona humana, respeta la convivencia escolar, las relaciones entre los pares y la comunicación entre profesores y alumnos. Buscamos que la suma de éstas actitudes genere un clima de respeto, alegría, trabajo, esfuerzo, estudio, solidarida, compañerismo, susceptibles de influir positivamente en cada uno de los mienbros de la comunidad educativa.</li>
         </ul>
+
       </div>
 
       <!-- Objetivos -->
-      <div class="tab-pane fade" id="objetivos" role="tabpanel" aria-labelledby="tab-objetivos">
+
+      <div class="tab-pane fade" id="objetivos" role="tabpanel">
         <h2 class="fw-bold text-success mb-4">Objetivos</h2>
         <h5>Orientar:</h5>
-        <p>
-          Para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.
-        </p>
-
-        <h5>Capacitar:</h5>
-        <p>
-          El dominio de un conjunto de elementos culturales instrumentales que para nuestro tiempo y para las condiciones del futuro inmediato resultan indispensables.
-        </p>
-
+        <p>para que los egresados puedan elegir su destino, haciendo jugar dentro de tal decisión sus condiciones, aptitudes y vocación en consonancia con la situación ambiental y las necesidades previsibles de la comunidad nacional a la que pertenecen.</p>
+        <h5>Capacitar:</h5> 
+        <p>el dominio de un conjunto de elemnetos culturales instrumentales que para nuestro tiempo y para las condiciones presumibles del futuro inmediato resultan absolutamente indispensables.</p>
         <h5>Formar:</h5>
-        <p>
-          Personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar, cívica y cultural.
-        </p>
-
-        <p>
-          Para lograr esos objetivos, la escuela debe abandonar la pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.
-        </p>
-        <p>
-          Se tenderá a la formación de hombres y mujeres hábiles y conscientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida.
-        </p>
+        <p>personalidades éticamente equilibradas, responsables y autónomas para la vida personal y social, la cual involucra a la vida familiar cívica y cultural.</p>
+        <br>
+        <p>Para lograr esos objetivos, la escuela debe abandonar definitivamente su pretensión de dar visiones completas del saber y fomentar en los alumnos aptitudes para comprender la realidad y comprometerse a actuar frente a ella.</p>
+        <p>Se tenderá entonces a la formación de hombres y mujeres hábiles y concientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida, impidiendo dentro de la esfera de acción de cada uno de ellos, todo fraude ó práctica dolosa que redunde en perjuicio del bien común.</p>
       </div>
-
     </div>
   </div>
 
   <!-- Footer dinámico -->
+
   <div id="footer-container"></div>
 
   <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
   <script src="script-general-sheet.js"></script>
 
   <script>
-    (function () {
-      const heroImg = document.getElementById('hero-img');
-      const heroTitle = document.getElementById('hero-title');
 
-      const sectionData = {
-        historia: {
-          img: "/Imagenes/escu.png",
-          title: "Nuestra Historia"
-        },
-        mision: {
-          img: "/Imagenes/imagen-mision.png",
-          title: "Misión"
-        },
-        objetivos: {
-          img: "/Imagenes/imagen3.png",
-          title: "Nuestros Objetivos"
-        }
-      };
+    const heroImg = document.getElementById('hero-img');
+    const heroTitle = document.getElementById('hero-title');
 
-      // Escucha los eventos 'shown.bs.tab' de los botones del tab
-      document.querySelectorAll('#myTab button').forEach(tab => {
-        tab.addEventListener('shown.bs.tab', e => {
-          // data-bs-target o href pueden contener '#id'
-          const targetAttr = e.target.getAttribute('data-bs-target') || e.target.getAttribute('href');
-          const target = targetAttr ? targetAttr.replace(/^#/, '') : null;
-
-          if (target && sectionData[target]) {
-            if (sectionData[target].img) heroImg.src = sectionData[target].img;
-            if (sectionData[target].title) heroTitle.textContent = sectionData[target].title;
-          }
-        });
+    const sectionData = {
+      historia: {
+        img: "/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 1 - 1200x765.webp",
+        title: "Nuestra Historia"
+      },
+      mision: {
+        img: "/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1200x765.webp",
+        title: "Nuestra Misión"
+      },
+      objetivos: {
+        img: "/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 1200x765.webp",
+        title: "Nuestros Objetivos"
+      }
+    };
+    document.querySelectorAll('#myTab button').forEach(tab => {
+      tab.addEventListener('shown.bs.tab', e => {
+        const target = e.target.getAttribute('data-bs-target').substring(1);
+        heroImg.src = sectionData[target].img;
+        heroTitle.textContent = sectionData[target].title;
       });
 
-    })();
+    });
+
   </script>
 
 </body>
+
 </html>
