@@ -139,7 +139,7 @@
   .card-container { height: 400px; max-width: 100%; }
 }
 
-/* ======== BOTÓN DE WHATSAPP ======== */
+  /* ======== BOTÓN DE WHATSAPP ======== */
   .whatsapp-btn {
     position: fixed;
     bottom: 20px;
@@ -155,13 +155,16 @@
     z-index: 1000;
     transition: transform 0.2s ease;
   }
+
   .whatsapp-btn:hover {
     transform: scale(1.1);
   }
+
   .whatsapp-btn img {
     width: 32px;
     height: 32px;
   }
+
   /* ======== RESPONSIVE PARA MÓVILES ======== */
   @media (max-width: 600px) {
     .whatsapp-btn {
@@ -170,8 +173,11 @@
       bottom: 15px;
       right: 15px;
     }
+
     .whatsapp-btn img {
       width: 26px;
       height: 26px;
     }
   }
+  
+/* ACA TERMINAN LOS ESTILOS CREADOS POR MARTINN*/
