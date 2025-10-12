@@ -54,7 +54,7 @@ document.getElementById("menu-container").innerHTML = `
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" id="institucionDropdown" role="button" data-bs-toggle="dropdown">Institución</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="historia2.html">Historia</a></li>
+            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
             <li><a class="dropdown-item disabled" href="#">Secretaría</a></li>
             <li><a class="dropdown-item" href="https://tour.panoee.net/68e85248d523005289815dbb/68e854d2b8f259720f15ce11">Recorrer Institución</a></li>
           </ul>
