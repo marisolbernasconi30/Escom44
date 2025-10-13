@@ -55,16 +55,18 @@
 </div>
 
 <!-- Esta es una prueba de las tarjetas utilizando Bootstrap -->
-<!-- Tarjetas de nivel secundario y nivel superior -->
-<!-- Tarjetas nivel secundario y superior -->
+
 <div class="row mt-2 justify-content-center">
   <!-- Tarjeta NIVEL MEDIO -->
   <div class="col-12 col-md-6">
-    <div class="card text-white mx-3 mb-3 mb-md-0 m-5">
-      <img src="Imagenes/fb2d0655c5776b86b6626d24b50b5aef3506d529.jpg" class="card-img" alt="Imagen">
+    <div class="card text-white mx-3 mb-3 mb-md-0 m-5" 
+         style="height: 350px; overflow: hidden;"> <!-- Altura fija desktop -->
+      <img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" 
+           class="card-img" alt="Imagen" 
+           style="object-fit: cover; height: 100%; width: 100%;"> <!-- Imagen se ajusta proporcionalmente -->
       <div class="card-img-overlay d-flex align-items-center justify-content-center">
         <a class="nav-link active text-white text-center" aria-current="page" href="nivel_medio7.html">
-          <h1><b>NIVEL MEDIO</b></h1>
+          <h1 class="card-title"><b>NIVEL MEDIO</b></h1>
         </a>
       </div>
     </div>
@@ -72,16 +74,40 @@
 
   <!-- Tarjeta NIVEL SUPERIOR -->
   <div class="col-12 col-md-6">
-    <div class="card text-white mx-3 mb-3 mb-md-0 m-5">
-      <img src="Imagenes/73814646819295362f183aecb78f7e6b33222d0f.jpg" class="card-img" alt="Imagen">
+    <div class="card text-white mx-3 mb-3 mb-md-0 m-5" 
+         style="height: 350px; overflow: hidden;">
+      <img src="Imagenes/foto general logo terciario_.jpg" 
+           class="card-img" alt="Imagen"
+           style="object-fit: cover; height: 100%; width: 100%;"> <!-- Imagen se ajusta proporcionalmente -->
       <div class="card-img-overlay d-flex align-items-center justify-content-center">
         <a class="nav-link active text-white text-center" aria-current="page" href="oferta_academica3.html">
-          <h1><b>NIVEL SUPERIOR</b></h1>
+          <h1 class="card-title"><b>NIVEL SUPERIOR</b></h1>
         </a>
       </div>
     </div>
   </div>
 </div>
+
+<!-- Ajustes responsivos -->
+<style>
+  /* Altura de tarjetas y tamaño de título */
+  @media (max-width: 768px) {
+    .card {
+      height: 250px !important; /* altura fija para celulares */
+    }
+    .card-title {
+      font-size: 1.5rem !important; /* título más chico en celulares */
+    }
+  }
+
+  @media (min-width: 769px) {
+    .card-title {
+      font-size: 2.5rem; /* título grande en desktop */
+    }
+  }
+</style>
+
+
 
 <!-- Fin de las tarjetas nivel superior y medio -->
 
@@ -124,7 +150,7 @@
     <!-- boton de intranet -->
    
     <div class="text-center">
-     <a href="https://www.escom44.com.ar/superior/login/index.php" class="banner-btn m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Intranet </a>
+     <a href="https://www.escom44.com.ar/superior/login/index.php" class="banner-btn m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Acceso alumnos </a>
      </div>
     </div>
 
