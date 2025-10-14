@@ -65,7 +65,7 @@ document.getElementById("menu-container").innerHTML = `
         </li>
 
         <li class="nav-item"><a class="nav-link" href="docentes4.html">Docentes</a></li>
-        <li class="nav-item"><a class="nav-link" href="#noticias">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
 
       </ul>
     </div>
@@ -151,7 +151,7 @@ document.getElementById("menu-container").innerHTML = `
               </div>
 
               <button type="submit" class="btn btn-primary">Enviar consulta</button>
-            
+
             </form>
           </div>
         </div>
