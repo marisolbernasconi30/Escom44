@@ -70,7 +70,7 @@ document.getElementById("menu-container").innerHTML = `
 
         <li class="nav-item"><a class="nav-link" href="docentes4.html">Docentes</a></li>
         <li class="nav-item"><a class="nav-link" href="#noticias">Eventos</a></li>
-        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+
       </ul>
     </div>
 
