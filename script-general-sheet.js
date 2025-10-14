@@ -5,21 +5,15 @@ document.getElementById("menu-container").innerHTML = `
 
 <div data-bs-theme="light">
   <!-- BARRA SUPERIOR -->
-  <div class="small py-1">
+  <div class="small">
     <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
       <!-- Datos de contacto -->
-  <div class="d-flex align-items-center flex-wrap">
-    <i class="bi bi-envelope px-2"> escom44@cegnet.com.ar</i>
-    <i class="bi bi-telephone px-2"> +54(03404)481266/481096</i>
-    <a class="nav-link px-2" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
-      <i class="bi bi-geo-alt-fill"> Sarmiento 755 - Gálvez, Santa Fe</i>
-    </a>
-  </div>
-        <div class="d-flex justify-item-center align-item-center">
-    <!-- Accesos -->
-      <button type="button" class="btn mx-1 p-1 nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal">Contacto</button>
-      <a type="button" class="btn mx-1 p-1 nav-link" href="#ingresantes">Ingresantes</a>
-	    <button type="button" class="btn mx-1 p-1 nav-link disabled" data-bs-toggle="modal" data-bs-target="#multiFormModal">Preguntas frecuentes</button>
+      <div class="d-flex align-items-center flex-wrap">
+        <i class="bi bi-envelope px-2"> escom44@cegnet.com.ar</i>
+        <i class="bi bi-telephone px-2"> +54(03404)481266/481096</i>
+        <a class="nav-link px-2" href="https://maps.app.goo.gl/DQ8vJ4FrvbSDC5Cu6" target="_blank">
+          <i class="bi bi-geo-alt-fill"> Sarmiento 755 - Gálvez, Santa Fe</i>
+        </a>
     </div>
   </div>
 </div>
@@ -63,10 +57,8 @@ document.getElementById("menu-container").innerHTML = `
             <li><a class="dropdown-item" href="oferta_academica3.html">Nivel superior</a></li>
           </ul>
         </li>
-
         <li class="nav-item"><a class="nav-link" href="docentes4.html">Docentes</a></li>
-        <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
-
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="modal" data-bs-target="#multiFormModal" style="cursor: pointer;">Contacto</a></li>
       </ul>
     </div>
 
