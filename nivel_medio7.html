@@ -14,8 +14,65 @@
    Bootstrap CSS
 ============================ -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style-general-sheet.css">
 
 <style>
+/* ============================
+   Fuente global
+============================ */
+body * { font-family: 'Lato', sans-serif !important; }
+
+/* ============================
+   Tarjetas animadas
+============================ */
+.card-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: .625rem; /* 10px */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.5s ease;
+}
+
+.card-content { 
+  transform: translateY(100%); 
+}
+
+.card-container:hover .card-content { 
+  transform: translateY(0); 
+}
+.card-container:hover .card-front { 
+  transform: translateY(-20%); 
+  opacity:0; 
+}
+
+/* ============================
+   Botón del banner hover
+============================ */
+.banner-btn { 
+  transition: transform .3s, background-color .3s;
+  font-weight: 700;
+}
+
+/* Efecto al pasar el mouse */
+.banner-btn:hover { 
+  transform: scale(1.05); 
+}
+
+/* ============================
+   Galería zoom
+============================ */
+.zoom { 
+  transition: transform .3s; 
+  cursor:pointer; 
+}
+.zoom:hover { 
+  transform: scale(1.1); 
+}
+
+/* ============================
+   Texto del banner responsive (mucho más grande)
+============================ */
 
 </style>
 </head>
@@ -29,22 +86,18 @@
 <!-- ============================
    Banner Principal
 ============================ -->
-<div class="position-relative w-100" style="padding-top:41.67%;">
-  <!-- Imagen de fondo -->
-  <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1920x800.webp" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Banner Nivel Medio">
-  
-  <!-- Capa oscura sobre la imagen -->
-  <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50"></div>
-  
-  <!-- Texto y botón centrados -->
-  <div class="position-absolute top-50 start-50 translate-middle text-center w-100 px-3">
-    <!-- Título gigante responsive -->
-    <h1 class="banner-text">Nivel Medio</h1>
+<div class="position-relative">
+    <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1920x800.webp" class="w-100 h-100 object-fit-cover" alt="">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+    <div class="position-absolute top-50 start-50 translate-middle text-white">
+      <h1 class="banner-text">Nivel medio</h1>
 
-    <!-- Botón grande con texto -->
-    <a href="https://escom44.com.ar/nivelmedio/index.php" class="banner-btn" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Inscripción a exámenes </a>
+      <!-- boton de intranet --> 
+    <div class="text-center">
+     <a href="https://escom44.com.ar/nivelmedio/index.php" class="banner-btn m-1" style="z-index: 1050;" target="_blank" rel="noopener noreferrer"> Exámenes </a>
+     </div>
+    </div>
   </div>
-</div>
 
 <!-- ============================
    Tarjetas Animadas

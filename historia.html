@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Escom44</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   
   <style>
     body {
-       font-family: 'Lato', sans-serif;
-       padding: 100px; /* Aquí se agrega el padding */
+       font-family: 'Lato', sans-serif;      
     }
     
     /* === Estilos del nuevo Banner === */
@@ -21,13 +22,6 @@
     .banner-image {
         /* Clases de Bootstrap: position-absolute top-0 start-0 w-100 h-100 object-fit-cover */
         filter: brightness(0.6); /* Oscurece la imagen, equivalente a tu filtro anterior */
-    }
-    .banner-text-h1 {
-        /* Estilo para el texto */
-        color: #ffffff;
-        font-size: 3rem; /* O puedes usar clases de Bootstrap como fs-1 o crear clases responsive */
-        font-weight: bold;
-        text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
     }
     /* === Fin Estilos del nuevo Banner === */
     
@@ -56,40 +50,54 @@
 
   <div id="menu-container"></div>
 
-  <div class="position-relative w-100 banner-container">
-    
-    <img 
-      id="hero-img" 
-      src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 1 - 1200x765.webp" 
-      class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover banner-image" 
-      alt="Sección">
-    
-    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50"></div>
-    
-    <div class="position-absolute top-50 start-50 translate-middle text-center w-100 px-3">
-      <h1 id="hero-title" class="banner-text-h1">Nuestra Historia</h1>
-    </div>
+<!-- ============================
+   Banner Principal
+============================ -->
+<div class="position-relative">
+  <img src="Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 1920x800.webp" class="w-100 h-100 object-fit-cover" alt="">
+  <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+  <div class="position-absolute top-50 start-50 translate-middle text-white">
+    <h1 class="banner-text">Nuestra historia</h1>
+      <!-- boton de intranet --> 
   </div>
+</div>
 
+<!-- ====================
+   Contenido de la pagina 
+  ==================== -->
 
-  <div class="container mt-4">
-    <ul class="nav nav-tabs" id="myTab" role="tablist">
-      <li class="nav-item">
-        <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
-      </li>
-      <li class="nav-item">
-        <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
-      </li>
-      <li class="nav-item">
-        <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
-      </li>
-    </ul>
+<div class="container-fluid mt-4">
+  
+  <!-- =================================
+   Botones del tab (definen pestañas)
+  =================================== -->
+  <ul class="nav nav-tabs" id="myTab" role="tablist">
+    <li class="nav-item">
+      <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" id="mision-tab" data-bs-toggle="tab" data-bs-target="#mision" type="button">Misión</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" id="objetivos-tab" data-bs-toggle="tab" data-bs-target="#objetivos" type="button">Objetivos</button>
+    </li>
+  </ul>
 
-
+    <!-- ============
+   Contenido pestañas
+    ============== -->
     <div class="tab-content" id="myTabContent">
+      <!-- ==================
+      Contenido pestaña historia
+      ====================== -->
+      
       <div class="tab-pane fade show active" id="historia" role="tabpanel">
-        <div class="row align-items-start mt-4">
-          <div class="col-md-7">
+        
+        <!-- ===========================================
+          Con esto se coloca imagen y texto a los costados
+          ============================================ -->
+        <div class="row justify-content-center align-items-start mt-4">
+          <div class="col-12 col-md-6">
             <h2 class="fw-bold text-danger mb-4">Historia</h2>
             <h4>1943</h4>
             <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
@@ -99,10 +107,11 @@
             <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
           </div>
 
-          <div class="col-md-5">
-            <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 768X432.webp" id="Foto escuesla" width="450px" height="350"  style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
+          <div class="col-12 col-md-6">
+            <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 768X432.webp" id="Foto escuesla" style="height: 450px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);" class="img-fluid">
           </div>
         </div>
+        
         <h4>1946</h4>
         <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
         Asesora: Sra. Nelly T. Q. de Riveros<br>
@@ -128,18 +137,19 @@
 
           Bajo la dirección de la Sra. Carmen Riera de Dálaglio y la colaboración de la directora Sra. Angélica B. de Baetti se crea el 1º Coro Polifónico de la escuela que funciona hasta 1963.</p>
           <br>
-          <table style="border-collapse: collapse;">
-            <tr>
-              <td style="padding-right: 30px;">
-                <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 768X432.webp" 
+          
+          <!-- ===========================================
+          Con esto se coloca imagen y texto a los costados
+          ============================================ -->
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <img class="img-fluid" src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 768X432.webp" 
                      id="Foto escuela" 
-                     width="450" 
                      height="350" 
                      alt="Foto de la escuela"
                      style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
-              </td>
-
-              <td style="vertical-align: top;">
+            </div>
+            <div class="col-12 col-md-6">
 
                 <h4>1964</h4>
                 <p>Julio: La Sociedad cooperadora adquiere el inmueble ubicado en la calle Sarmiento 755.</p>
@@ -150,9 +160,10 @@
                 <p>La directora del establecimiento, Sra. Angélica B. de Baetti, reorganiza el Coro Polifónico.</p>
                 <h4>1975</h4>
                 <p>Comienza el 1º curso de Peritos Mercantiles Nocturno.</p>
-              </td>
-            </tr>
-          </table>
+              
+            </div>
+          </div>
+
           <h4>1978</h4>
 
           <p>Primera Promocion de Peritos Mercantiles.</p>
@@ -316,6 +327,10 @@
         
         
         </div>
+      
+      <!-- ==================
+      Contenido pestaña misión
+      ====================== -->
       <div class="tab-pane fade" id="mision" role="tabpanel">
         <h2 class="fw-bold text-primary mb-4">Misión</h2>
         <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
@@ -326,7 +341,10 @@
         </ul>
 
       </div>
-
+      
+      <!-- ==================
+      Contenido pestaña objetivos
+      ====================== -->
       <div class="tab-pane fade" id="objetivos" role="tabpanel">
         <h2 class="fw-bold text-success mb-4">Objetivos</h2>
         <h5>Orientar:</h5>
@@ -340,7 +358,7 @@
         <p>Se tenderá entonces a la formación de hombres y mujeres hábiles y concientes de los problemas socioeconómicos, culturales y ambientales, de una personalidad moral que les permita actuar intachablemente en la vida, impidiendo dentro de la esfera de acción de cada uno de ellos, todo fraude ó práctica dolosa que redunde en perjuicio del bien común.</p>
       </div>
     </div>
-  </div>
+</div>
 
   <div id="footer-container"></div>
 
@@ -378,5 +396,7 @@
 
   </script>
 
+
+  
 </body>
 </html>
