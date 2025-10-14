@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -61,7 +62,15 @@
   </div>
 </div>
 
+<!-- ====================
+   Contenido de la pagina 
+  ==================== -->
+
 <div class="container-fluid mt-4">
+  
+  <!-- =================================
+   Botones del tab (definen pestañas)
+  =================================== -->
   <ul class="nav nav-tabs" id="myTab" role="tablist">
     <li class="nav-item">
       <button class="nav-link active" id="historia-tab" data-bs-toggle="tab" data-bs-target="#historia" type="button">Historia</button>
@@ -74,11 +83,21 @@
     </li>
   </ul>
 
-
+    <!-- ============
+   Contenido pestañas
+    ============== -->
     <div class="tab-content" id="myTabContent">
+      <!-- ==================
+      Contenido pestaña historia
+      ====================== -->
+      
       <div class="tab-pane fade show active" id="historia" role="tabpanel">
-        <div class="row align-items-start mt-4">
-          <div class="col-md-7">
+        
+        <!-- ===========================================
+          Con esto se coloca imagen y texto a los costados
+          ============================================ -->
+        <div class="row justify-content-center align-items-start mt-4">
+          <div class="col-12 col-md-6">
             <h2 class="fw-bold text-danger mb-4">Historia</h2>
             <h4>1943</h4>
             <p>1/6 <br>Comienza el 1er Año en la Escuela de Artes y Oficios de la Nacion bajo la direccion del Sr. Ignacio Sancho siendo Secretrio Justo A. Diana.
@@ -88,10 +107,11 @@
             <p>1/9 <br> Fue separada de la escuela de Artes y Oficios (hoy E.N.E.T Nº1)24/12: Toma la posecion del cargo la directora de la Esceula Nacional de Comercio la Sra. Nelly Tascheret de Riveros.</p>
           </div>
 
-          <div class="col-md-5">
-            <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 768X432.webp" id="Foto escuesla" width="450px" height="350"  style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
+          <div class="col-12 col-md-6">
+            <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 2 - 768X432.webp" id="Foto escuesla" style="height: 450px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);" class="img-fluid">
           </div>
         </div>
+        
         <h4>1946</h4>
         <p>30/3 <br> quedo constituida la 1º Sociedad Cooperadora de la siguiente Forma:<br>
         Asesora: Sra. Nelly T. Q. de Riveros<br>
@@ -117,18 +137,19 @@
 
           Bajo la dirección de la Sra. Carmen Riera de Dálaglio y la colaboración de la directora Sra. Angélica B. de Baetti se crea el 1º Coro Polifónico de la escuela que funciona hasta 1963.</p>
           <br>
-          <table style="border-collapse: collapse;">
-            <tr>
-              <td style="padding-right: 30px;">
-                <img src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 768X432.webp" 
+          
+          <!-- ===========================================
+          Con esto se coloca imagen y texto a los costados
+          ============================================ -->
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <img class="img-fluid" src="/Imagenes/Imagenes Webp/Imagenes Carrusel Inicio/Carrusel 3 - 768X432.webp" 
                      id="Foto escuela" 
-                     width="450" 
                      height="350" 
                      alt="Foto de la escuela"
                      style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
-              </td>
-
-              <td style="vertical-align: top;">
+            </div>
+            <div class="col-12 col-md-6">
 
                 <h4>1964</h4>
                 <p>Julio: La Sociedad cooperadora adquiere el inmueble ubicado en la calle Sarmiento 755.</p>
@@ -139,9 +160,10 @@
                 <p>La directora del establecimiento, Sra. Angélica B. de Baetti, reorganiza el Coro Polifónico.</p>
                 <h4>1975</h4>
                 <p>Comienza el 1º curso de Peritos Mercantiles Nocturno.</p>
-              </td>
-            </tr>
-          </table>
+              
+            </div>
+          </div>
+
           <h4>1978</h4>
 
           <p>Primera Promocion de Peritos Mercantiles.</p>
@@ -305,6 +327,10 @@
         
         
         </div>
+      
+      <!-- ==================
+      Contenido pestaña misión
+      ====================== -->
       <div class="tab-pane fade" id="mision" role="tabpanel">
         <h2 class="fw-bold text-primary mb-4">Misión</h2>
         <p>En la educación actual tratamos de mirar al futuro, en el presente, sin diseñar el pasado, pero definiendo en cada día ese futudo, revalorizando los procesos formativos que avanzando más allá de la educación intelectual y técnico-profesional atienden a todas las dimensiones de la persona.<br> 
@@ -315,7 +341,10 @@
         </ul>
 
       </div>
-
+      
+      <!-- ==================
+      Contenido pestaña objetivos
+      ====================== -->
       <div class="tab-pane fade" id="objetivos" role="tabpanel">
         <h2 class="fw-bold text-success mb-4">Objetivos</h2>
         <h5>Orientar:</h5>
