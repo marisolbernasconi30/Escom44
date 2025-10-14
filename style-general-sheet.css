@@ -19,7 +19,7 @@
 .banner-btn {
   background-color: #1a73a7;
   color:white;
-  padding: 1rem 2rem;
+  padding: 1rem 1rem;
   font-size: 2rem;
   border-radius: 100px;
   border: none;
@@ -37,17 +37,18 @@
 }
 
 /* RESPONSIVE BANNER */
+
 @media (max-width: 992px){
-  .banner-text{ font-size:6rem; }
-  .banner-btn{ font-size:1.8rem; padding: 0.8rem 2rem; }
+  .banner-text{ font-size:2rem; }
+  .banner-btn{ font-size:1rem; padding: 0.5rem 0.5rem; }
 }
 @media (max-width: 768px){
-  .banner-text{ font-size: 4rem; }
-  .banner-btn{ font-size: 1.5rem; padding: 0.7rem 1.5rem; }
+  .banner-text{ font-size: 1.75rem; }
+  .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
 }
 @media (max-width: 576px){
-  .banner-text{ font-size: 3rem; }
-  .banner-btn{ font-size: 1.3rem; padding: 0.6rem 1rem; }
+  .banner-text{ font-size: 1.5rem; }
+  .banner-btn{ font-size: 1rem; padding: 0.5rem 0.5rem; }
 }
 
 /* TARJETAS ANIMADAS */
@@ -139,45 +140,26 @@
   .card-container { height: 400px; max-width: 100%; }
 }
 
-  /* ======== BOTÓN DE WHATSAPP ======== */
-  .whatsapp-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    width: 60px;
-    height: 60px;
-    background-color: #25D366;
-    border-radius: 50%;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 1000;
-    transition: transform 0.2s ease;
-  }
-
-  .whatsapp-btn:hover {
-    transform: scale(1.1);
-  }
-
-  .whatsapp-btn img {
-    width: 32px;
-    height: 32px;
-  }
-
-  /* ======== RESPONSIVE PARA MÓVILES ======== */
-  @media (max-width: 600px) {
-    .whatsapp-btn {
-      width: 50px;
-      height: 50px;
-      bottom: 15px;
-      right: 15px;
-    }
-
-    .whatsapp-btn img {
-      width: 26px;
-      height: 26px;
-    }
-  }
-  
 /* ACA TERMINAN LOS ESTILOS CREADOS POR MARTINN*/
+
+/* ESTILOS CREADOS MARCOSS*/
+/* Altura fija solo para los carruseles custom */
+.custom-carousel .carousel-item img {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Título de la card */
+.card-title-top {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px 0 4px 0;
+}
+
+/* Descripción de la card */
+.card-desc {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  padding-bottom: 8px;
+}
