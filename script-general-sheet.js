@@ -73,11 +73,11 @@ document.getElementById("menu-container").innerHTML = `
     <div class="modal-content">
 
       <div class="modal-header">
-        <div class="border rounded bg-secondary"> 
-          <img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo Institución" width="70" class="me-2">
+        <div class="border rounded"> 
+          <img src="Imagenes/ImagenesWebp/LogoEscom44/LogoAzul.webp" alt="Logo Institución" width="70" class="me-2">
           <span class="d-none d-md-inline"><strong>Escuela Superior de Comercio Nº44</strong></span>
-          <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis de sistemas.webp" alt="Logo Institución" width="50" class="me-0">
-          <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp" alt="Logo Institución" width="50" class="me-2">
+          <img src="Imagenes/ImagenesWebp/TarjetasInicio/LogoAnalisis_de_sistemas.webp" alt="Logo Institución" width="50" class="me-0">
+          <img src="Imagenes/ImagenesWebp/TarjetasInicio/Logo_Gestion_Industrial.webp" alt="Logo Institución" width="50" class="me-2">
         </div>
         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
       </div>
