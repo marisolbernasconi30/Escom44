@@ -25,10 +25,10 @@ document.getElementById("menu-container").innerHTML = `
 
     <!-- LOGO -->
     <a class="navbar-brand d-flex align-items-center" href="pagina_principal1.html">
-      <img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo Institución" width="70" class="me-2">
+      <img src="Imagenes/ImagenesWebp/LogoEscom44/LogoAzul.webp" alt="Logo Institución" width="70" class="me-2">
       <span class="d-none d-md-inline"><strong>Escuela Superior de Comercio Nº44</strong></span>
-      <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Analisis de sistemas.webp" alt="Logo Institución" width="50" class="me-0">
-      <img src="Imagenes/Imagenes Webp/Imagenes Tarjetas Inicio/Logo-Gestion Industrial.webp" alt="Logo Institución" width="50" class="me-2">
+      <img src="Imagenes/ImagenesWebp/TarjetasInicio/LogoAnalisis_de_sistemas.webp" alt="Logo Institución" width="50" class="me-0">
+      <img src="Imagenes/ImagenesWebp/TarjetasInicio/Logo_Gestion_Industrial.webp" alt="Logo Institución" width="50" class="me-2">
     </a>
 
     <!-- Botón hamburguesa -->
@@ -165,7 +165,7 @@ document.getElementById("footer-container").innerHTML = `
   <footer class="d-md-flex py-1 mt-1 align-items-center border-top">
     <!-- Logo --> 
     <div class="col-md-4 text-center mb-3 mb-md-0">
-      <a href="pagina_principal1.html"><img src="Imagenes/Imagenes Webp/Logo Escom44/Logo-Azul.webp" alt="Logo" width="70" class="me-2"></a>
+      <a href="pagina_principal1.html"><img src="Imagenes/ImagenesWebp/LogoEscom44/LogoAzul.webp" alt="Logo" width="70" class="me-2"></a>
     </div>
     <!-- Texto institucional -->
     <div class="col-md-4 text-center mb-3 mb-md-0">
